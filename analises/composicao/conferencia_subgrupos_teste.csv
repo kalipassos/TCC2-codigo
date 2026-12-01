@@ -1,0 +1,43 @@
+cenario,base,modelo,subgrupo,n_usado,n_teste,n_treino,confere
+1,CheXpert,dinov3,0-19,349,349,1084.0,True
+1,CheXpert,dinov3,20-39,4884,4884,17325.0,True
+1,CheXpert,dinov3,40-59,11458,11458,41545.0,True
+1,CheXpert,dinov3,60-79,14731,14731,53065.0,True
+1,CheXpert,dinov3,80+,6300,6300,21941.0,True
+1,CheXpert,dinov3,Female,15718,15718,55459.0,True
+1,CheXpert,dinov3,Male,22004,22004,79502.0,True
+1,CheXpert,effb0,0-19,349,349,1084.0,True
+1,CheXpert,effb0,20-39,4884,4884,17325.0,True
+1,CheXpert,effb0,40-59,11458,11458,41545.0,True
+1,CheXpert,effb0,60-79,14731,14731,53065.0,True
+1,CheXpert,effb0,80+,6300,6300,21941.0,True
+1,CheXpert,effb0,Female,15718,15718,55459.0,True
+1,CheXpert,effb0,Male,22004,22004,79502.0,True
+1,CheXpert,effb4,0-19,349,349,1084.0,True
+1,CheXpert,effb4,20-39,4884,4884,17325.0,True
+1,CheXpert,effb4,40-59,11458,11458,41545.0,True
+1,CheXpert,effb4,60-79,14731,14731,53065.0,True
+1,CheXpert,effb4,80+,6300,6300,21941.0,True
+1,CheXpert,effb4,Female,15718,15718,55459.0,True
+1,CheXpert,effb4,Male,22004,22004,79502.0,True
+3,CheXpert,treinado no chexpert,Female,15718,15718,,True
+3,CheXpert,treinado no chexpert,Male,22004,22004,,True
+3,CheXpert,treinado no chexpert,0-19,349,349,,True
+3,CheXpert,treinado no chexpert,20-39,4884,4884,,True
+3,CheXpert,treinado no chexpert,40-59,11458,11458,,True
+3,CheXpert,treinado no chexpert,60-79,14731,14731,,True
+3,CheXpert,treinado no chexpert,80+,6300,6300,,True
+3,CheXpert,treinado no brax,Female,15718,15718,,True
+3,CheXpert,treinado no brax,Male,22004,22004,,True
+3,CheXpert,treinado no brax,0-19,349,349,,True
+3,CheXpert,treinado no brax,20-39,4884,4884,,True
+3,CheXpert,treinado no brax,40-59,11458,11458,,True
+3,CheXpert,treinado no brax,60-79,14731,14731,,True
+3,CheXpert,treinado no brax,80+,6300,6300,,True
+1 e 3,BRAX,effb0,0-19,611,611,,True
+1 e 3,BRAX,effb0,20-39,721,721,,True
+1 e 3,BRAX,effb0,40-59,1224,1224,,True
+1 e 3,BRAX,effb0,60-79,918,918,,True
+1 e 3,BRAX,effb0,80+,418,418,,True
+1 e 3,BRAX,effb0,Female,1975,1975,,True
+1 e 3,BRAX,effb0,Male,1917,1917,,True

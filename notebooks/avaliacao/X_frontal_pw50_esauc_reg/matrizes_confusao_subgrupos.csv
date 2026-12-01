@@ -1,0 +1,379 @@
+treino,atributo,grupo,achado,n,n_pos,VP,FP,FN,VN
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,No Finding,15718,1497,1191,2766,306,11455
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Enlarged Cardiomediastinum,15718,1528,933,6109,595,8081
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Cardiomegaly,15718,2447,1941,3395,506,9876
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Lung Opacity,15718,7948,5991,3268,1957,4502
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Lung Lesion,15718,688,541,6102,147,8928
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Edema,15718,5274,4297,3080,977,7364
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Consolidation,15718,3104,2393,6128,711,6486
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Pneumonia,15718,1693,1105,4048,588,9977
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Atelectasis,15718,5019,3824,5096,1195,5603
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Pneumothorax,15718,1533,1064,3014,469,11171
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Pleural Effusion,15718,7194,5953,2253,1241,6271
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Pleural Other,15718,313,236,5020,77,10385
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Fracture,15718,588,386,3588,202,11542
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Support Devices,15718,8481,6913,2242,1568,4995
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,No Finding,22004,1878,1485,3678,393,16448
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Enlarged Cardiomediastinum,22004,2295,1517,9203,778,10506
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Cardiomegaly,22004,3654,2820,4423,834,13927
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Lung Opacity,22004,11354,8497,4492,2857,6158
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Lung Lesion,22004,901,698,8395,203,12708
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Edema,22004,6913,5485,4211,1428,10880
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Consolidation,22004,4276,3158,8434,1118,9294
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Pneumonia,22004,2378,1551,5569,827,14057
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Atelectasis,22004,6843,5211,7027,1632,8134
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Pneumothorax,22004,2436,1811,5315,625,14253
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Pleural Effusion,22004,9867,7932,3041,1935,9096
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Pleural Other,22004,533,448,7681,85,13790
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Fracture,22004,1081,765,7574,316,13349
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Support Devices,22004,12706,10508,2961,2198,6337
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,No Finding,349,72,68,93,4,184
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Enlarged Cardiomediastinum,349,23,14,108,9,218
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Cardiomegaly,349,44,31,28,13,277
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Lung Opacity,349,138,92,46,46,165
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Lung Lesion,349,10,6,148,4,191
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Edema,349,55,25,41,30,253
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Consolidation,349,56,36,86,20,207
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Pneumonia,349,44,22,60,22,245
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Atelectasis,349,81,52,65,29,203
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Pneumothorax,349,59,52,150,7,140
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Pleural Effusion,349,112,81,35,31,202
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Pleural Other,349,4,4,105,0,240
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Fracture,349,15,12,110,3,224
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Support Devices,349,175,134,55,41,119
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,No Finding,4884,849,767,1179,82,2856
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Enlarged Cardiomediastinum,4884,480,267,1531,213,2873
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Cardiomegaly,4884,582,416,640,166,3662
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Lung Opacity,4884,2160,1470,740,690,1984
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Lung Lesion,4884,147,94,1738,53,2999
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Edema,4884,1168,829,696,339,3020
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Consolidation,4884,826,603,1417,223,2641
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Pneumonia,4884,432,238,955,194,3497
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Atelectasis,4884,1221,870,1149,351,2514
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Pneumothorax,4884,662,531,1602,131,2620
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Pleural Effusion,4884,1738,1314,593,424,2553
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Pleural Other,4884,95,77,1465,18,3324
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Fracture,4884,250,186,1561,64,3073
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Support Devices,4884,2811,2318,649,493,1424
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,No Finding,11458,1279,1069,2383,210,7796
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Enlarged Cardiomediastinum,11458,1146,701,4303,445,6009
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Cardiomegaly,11458,1705,1340,2034,365,7719
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Lung Opacity,11458,5466,3838,2235,1628,3757
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Lung Lesion,11458,432,316,4088,116,6938
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Edema,11458,3586,2812,2059,774,5813
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Consolidation,11458,2102,1463,3939,639,5417
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Pneumonia,11458,1148,725,2552,423,7758
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Atelectasis,11458,3502,2608,3494,894,4462
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Pneumothorax,11458,1155,831,2602,324,7701
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Pleural Effusion,11458,4626,3623,1561,1003,5271
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Pleural Other,11458,217,176,3399,41,7842
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Fracture,11458,445,333,3350,112,7663
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Support Devices,11458,6760,5505,1523,1255,3175
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,No Finding,14731,964,657,2113,307,11654
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Enlarged Cardiomediastinum,14731,1513,1012,6411,501,6807
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Cardiomegaly,14731,2292,1742,3158,550,9281
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Lung Opacity,14731,7772,6026,3324,1746,3635
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Lung Lesion,14731,687,582,5770,105,8274
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Edema,14731,4809,3891,2999,918,6923
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Consolidation,14731,2995,2326,6191,669,5545
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Pneumonia,14731,1509,968,3879,541,9343
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Atelectasis,14731,4978,3889,5044,1089,4709
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Pneumothorax,14731,1708,1254,3065,454,9958
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Pleural Effusion,14731,7322,6096,2153,1226,5256
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Pleural Other,14731,336,269,5252,67,9143
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Fracture,14731,600,400,4220,200,9911
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Support Devices,14731,8438,7004,2081,1434,4212
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,No Finding,6300,211,115,676,96,5413
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Enlarged Cardiomediastinum,6300,661,456,2959,205,2680
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Cardiomegaly,6300,1478,1232,1958,246,2864
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Lung Opacity,6300,3766,3062,1415,704,1119
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Lung Lesion,6300,313,241,2753,72,3234
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Edema,6300,2569,2225,1496,344,2235
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Consolidation,6300,1401,1123,2929,278,1970
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Pneumonia,6300,938,703,2171,235,3191
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Atelectasis,6300,2080,1616,2371,464,1849
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Pneumothorax,6300,385,207,910,178,5005
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Pleural Effusion,6300,3263,2771,952,492,2085
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Pleural Other,6300,194,158,2480,36,3626
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Fracture,6300,359,220,1921,139,4020
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Support Devices,6300,3003,2460,895,543,2402
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,No Finding,31923,2303,1699,4517,604,25103
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Enlarged Cardiomediastinum,31923,3142,2004,12557,1138,16224
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Cardiomegaly,31923,5278,4155,6911,1123,19734
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Lung Opacity,31923,17206,13623,7144,3583,7573
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Lung Lesion,31923,1114,822,10540,292,20269
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Edema,31923,11683,9548,7066,2135,13174
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Consolidation,31923,6555,5075,13216,1480,12152
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Pneumonia,31923,3389,2231,8290,1158,20244
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Atelectasis,31923,10564,8254,11140,2310,10219
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Pneumothorax,31923,3533,2585,7018,948,21372
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Pleural Effusion,31923,15169,12571,4796,2598,11958
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Pleural Other,31923,501,356,8604,145,22818
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Fracture,31923,1349,934,8838,415,21736
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Support Devices,31923,19580,16719,4904,2861,7439
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,No Finding,5796,1072,977,1926,95,2798
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Enlarged Cardiomediastinum,5796,681,446,2754,235,2361
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Cardiomegaly,5796,821,605,906,216,4069
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Lung Opacity,5796,2096,865,615,1231,3085
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Lung Lesion,5796,475,417,3955,58,1366
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Edema,5796,503,233,225,270,5068
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Consolidation,5796,825,476,1345,349,3626
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Pneumonia,5796,682,425,1327,257,3787
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Atelectasis,5796,1297,780,983,517,3516
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Pneumothorax,5796,436,290,1310,146,4050
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Pleural Effusion,5796,1891,1314,498,577,3407
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Pleural Other,5796,344,327,4096,17,1356
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Fracture,5796,319,216,2323,103,3154
+dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Support Devices,5796,1607,702,298,905,3891
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,No Finding,15718,1497,1195,2836,302,11385
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Enlarged Cardiomediastinum,15718,1528,1039,7509,489,6681
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Cardiomegaly,15718,2447,1898,3545,549,9726
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Lung Opacity,15718,7948,5984,3283,1964,4487
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Lung Lesion,15718,688,461,4633,227,10397
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Edema,15718,5274,4090,2871,1184,7573
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Consolidation,15718,3104,2316,5982,788,6632
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Pneumonia,15718,1693,1077,4462,616,9563
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Atelectasis,15718,5019,3405,4372,1614,6327
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Pneumothorax,15718,1533,1007,2856,526,11329
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Pleural Effusion,15718,7194,5937,2611,1257,5913
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Pleural Other,15718,313,225,5019,88,10386
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Fracture,15718,588,367,3810,221,11320
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Support Devices,15718,8481,6326,1857,2155,5380
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,No Finding,22004,1878,1458,3971,420,16155
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Enlarged Cardiomediastinum,22004,2295,1656,10808,639,8901
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Cardiomegaly,22004,3654,2773,4656,881,13694
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Lung Opacity,22004,11354,8409,4583,2945,6067
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Lung Lesion,22004,901,601,6376,300,14727
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Edema,22004,6913,5334,4107,1579,10984
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Consolidation,22004,4276,3063,8379,1213,9349
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Pneumonia,22004,2378,1530,5828,848,13798
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Atelectasis,22004,6843,4734,6195,2109,8966
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Pneumothorax,22004,2436,1730,4870,706,14698
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Pleural Effusion,22004,9867,7963,3357,1904,8780
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Pleural Other,22004,533,417,7732,116,13739
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Fracture,22004,1081,699,7245,382,13678
+effb0_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Support Devices,22004,12706,9644,2499,3062,6799
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,No Finding,349,72,68,93,4,184
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Enlarged Cardiomediastinum,349,23,18,124,5,202
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Cardiomegaly,349,44,28,28,16,277
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Lung Opacity,349,138,86,50,52,161
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Lung Lesion,349,10,6,87,4,252
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Edema,349,55,20,32,35,262
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Consolidation,349,56,35,91,21,202
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Pneumonia,349,44,25,75,19,230
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Atelectasis,349,81,47,76,34,192
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Pneumothorax,349,59,49,147,10,143
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Pleural Effusion,349,112,70,39,42,198
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Pleural Other,349,4,3,93,1,252
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Fracture,349,15,9,106,6,228
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Support Devices,349,175,135,50,40,124
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,No Finding,4884,849,776,1253,73,2782
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Enlarged Cardiomediastinum,4884,480,296,1869,184,2535
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Cardiomegaly,4884,582,398,645,184,3657
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Lung Opacity,4884,2160,1426,738,734,1986
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Lung Lesion,4884,147,80,1167,67,3570
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Edema,4884,1168,794,637,374,3079
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Consolidation,4884,826,570,1358,256,2700
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Pneumonia,4884,432,231,927,201,3525
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Atelectasis,4884,1221,754,1020,467,2643
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Pneumothorax,4884,662,502,1389,160,2833
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Pleural Effusion,4884,1738,1308,628,430,2518
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Pleural Other,4884,95,74,1274,21,3515
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Fracture,4884,250,158,1298,92,3336
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Support Devices,4884,2811,2149,564,662,1509
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,No Finding,11458,1279,1061,2525,218,7654
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Enlarged Cardiomediastinum,11458,1146,764,5219,382,5093
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Cardiomegaly,11458,1705,1298,2158,407,7595
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Lung Opacity,11458,5466,3822,2244,1644,3748
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Lung Lesion,11458,432,264,3117,168,7909
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Edema,11458,3586,2720,1920,866,5952
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Consolidation,11458,2102,1423,3902,679,5454
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Pneumonia,11458,1148,705,2808,443,7502
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Atelectasis,11458,3502,2392,3026,1110,4930
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Pneumothorax,11458,1155,787,2350,368,7953
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Pleural Effusion,11458,4626,3622,1720,1004,5112
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Pleural Other,11458,217,160,3384,57,7857
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Fracture,11458,445,305,3162,140,7851
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Support Devices,11458,6760,5059,1250,1701,3448
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,No Finding,14731,964,627,2275,337,11492
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Enlarged Cardiomediastinum,14731,1513,1107,7574,406,5644
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Cardiomegaly,14731,2292,1728,3358,564,9081
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Lung Opacity,14731,7772,5968,3365,1804,3594
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Lung Lesion,14731,687,497,4502,190,9542
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Edema,14731,4809,3753,2937,1056,6985
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Consolidation,14731,2995,2255,6103,740,5633
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Pneumonia,14731,1509,982,4152,527,9070
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Atelectasis,14731,4978,3506,4458,1472,5295
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Pneumothorax,14731,1708,1180,2904,528,10119
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Pleural Effusion,14731,7322,6101,2469,1221,4940
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Pleural Other,14731,336,252,5277,84,9118
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Fracture,14731,600,357,4246,243,9885
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Support Devices,14731,8438,6385,1707,2053,4586
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,No Finding,6300,211,121,661,90,5428
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Enlarged Cardiomediastinum,6300,661,510,3531,151,2108
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Cardiomegaly,6300,1478,1219,2012,259,2810
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Lung Opacity,6300,3766,3091,1469,675,1065
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Lung Lesion,6300,313,215,2136,98,3851
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Edema,6300,2569,2137,1452,432,2279
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Consolidation,6300,1401,1096,2907,305,1992
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Pneumonia,6300,938,664,2328,274,3034
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Atelectasis,6300,2080,1440,1987,640,2233
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Pneumothorax,6300,385,219,936,166,4979
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Pleural Effusion,6300,3263,2799,1112,464,1925
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Pleural Other,6300,194,153,2723,41,3383
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Fracture,6300,359,237,2243,122,3698
+effb0_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Support Devices,6300,3003,2242,785,761,2512
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,No Finding,31923,2303,1677,4728,626,24892
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Enlarged Cardiomediastinum,31923,3142,2176,15125,966,13656
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Cardiomegaly,31923,5278,4067,7156,1211,19489
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Lung Opacity,31923,17206,13547,7288,3659,7429
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Lung Lesion,31923,1114,662,7456,452,23353
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Edema,31923,11683,9237,6787,2446,13453
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Consolidation,31923,6555,4934,13075,1621,12293
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Pneumonia,31923,3389,2128,8487,1261,20047
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Atelectasis,31923,10564,7432,9741,3132,11618
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Pneumothorax,31923,3533,2492,6892,1041,21498
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Pleural Effusion,31923,15169,12609,5419,2560,11335
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Pleural Other,31923,501,326,8506,175,22916
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Fracture,31923,1349,840,8304,509,22270
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Support Devices,31923,19580,15560,4217,4020,8126
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,No Finding,5796,1072,976,2077,96,2647
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Enlarged Cardiomediastinum,5796,681,519,3189,162,1926
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Cardiomegaly,5796,821,604,1044,217,3931
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Lung Opacity,5796,2096,846,578,1250,3122
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Lung Lesion,5796,475,400,3551,75,1770
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Edema,5796,503,186,191,317,5102
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Consolidation,5796,825,445,1284,380,3687
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Pneumonia,5796,682,479,1802,203,3312
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Atelectasis,5796,1297,706,826,591,3673
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Pneumothorax,5796,436,245,833,191,4527
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Pleural Effusion,5796,1891,1291,548,600,3357
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Pleural Other,5796,344,315,4243,29,1209
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Fracture,5796,319,225,2749,94,2728
+effb0_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Support Devices,5796,1607,410,139,1197,4050
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,No Finding,15718,1497,1216,3077,281,11144
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Enlarged Cardiomediastinum,15718,1528,767,4941,761,9249
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Cardiomegaly,15718,2447,1899,3483,548,9788
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Lung Opacity,15718,7948,6274,3599,1674,4171
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Lung Lesion,15718,688,456,4526,232,10504
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Edema,15718,5274,4345,3300,929,7144
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Consolidation,15718,3104,2489,6674,615,5940
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Pneumonia,15718,1693,1114,4490,579,9535
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Atelectasis,15718,5019,3867,5249,1152,5450
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Pneumothorax,15718,1533,1010,2682,523,11503
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Pleural Effusion,15718,7194,5927,2354,1267,6170
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Pleural Other,15718,313,216,4782,97,10623
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Fracture,15718,588,376,3870,212,11260
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Female,Support Devices,15718,8481,6628,1955,1853,5282
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,No Finding,22004,1878,1515,4189,363,15937
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Enlarged Cardiomediastinum,22004,2295,1281,7866,1014,11843
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Cardiomegaly,22004,3654,2760,4534,894,13816
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Lung Opacity,22004,11354,8781,4910,2573,5740
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Lung Lesion,22004,901,609,6095,292,15008
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Edema,22004,6913,5629,4691,1284,10400
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Consolidation,22004,4276,3316,9303,960,8425
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Pneumonia,22004,2378,1546,5701,832,13925
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Atelectasis,22004,6843,5337,7465,1506,7696
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Pneumothorax,22004,2436,1677,4653,759,14915
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Pleural Effusion,22004,9867,7913,3165,1954,8972
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Pleural Other,22004,533,424,6880,109,14591
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Fracture,22004,1081,743,7048,338,13875
+effb4_seed42_uones_frontal_pw50_esauc_reg,sex,Male,Support Devices,22004,12706,10151,2660,2555,6638
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,No Finding,349,72,67,107,5,170
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Enlarged Cardiomediastinum,349,23,8,88,15,238
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Cardiomegaly,349,44,30,27,14,278
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Lung Opacity,349,138,92,50,46,161
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Lung Lesion,349,10,5,75,5,264
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Edema,349,55,25,50,30,244
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Consolidation,349,56,36,95,20,198
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Pneumonia,349,44,25,66,19,239
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Atelectasis,349,81,53,77,28,191
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Pneumothorax,349,59,49,133,10,157
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Pleural Effusion,349,112,78,34,34,203
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Pleural Other,349,4,4,74,0,271
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Fracture,349,15,12,99,3,235
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,0-19,Support Devices,349,175,125,50,50,124
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,No Finding,4884,849,788,1344,61,2691
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Enlarged Cardiomediastinum,4884,480,215,1150,265,3254
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Cardiomegaly,4884,582,391,608,191,3694
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Lung Opacity,4884,2160,1491,801,669,1923
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Lung Lesion,4884,147,91,1111,56,3626
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Edema,4884,1168,854,767,314,2949
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Consolidation,4884,826,606,1537,220,2521
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Pneumonia,4884,432,252,992,180,3460
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Atelectasis,4884,1221,856,1217,365,2446
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Pneumothorax,4884,662,486,1366,176,2856
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Pleural Effusion,4884,1738,1293,571,445,2575
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Pleural Other,4884,95,69,1129,26,3660
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Fracture,4884,250,176,1311,74,3323
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,20-39,Support Devices,4884,2811,2217,599,594,1474
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,No Finding,11458,1279,1084,2691,195,7488
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Enlarged Cardiomediastinum,11458,1146,569,3551,577,6761
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Cardiomegaly,11458,1705,1296,2080,409,7673
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Lung Opacity,11458,5466,3999,2441,1467,3551
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Lung Lesion,11458,432,260,3055,172,7971
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Edema,11458,3586,2851,2180,735,5692
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Consolidation,11458,2102,1567,4397,535,4959
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Pneumonia,11458,1148,735,2718,413,7592
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Atelectasis,11458,3502,2637,3657,865,4299
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Pneumothorax,11458,1155,774,2257,381,8046
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Pleural Effusion,11458,4626,3588,1594,1038,5238
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Pleural Other,11458,217,161,2949,56,8292
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Fracture,11458,445,316,3196,129,7817
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,40-59,Support Devices,11458,6760,5286,1336,1474,3362
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,No Finding,14731,964,671,2422,293,11345
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Enlarged Cardiomediastinum,14731,1513,861,5423,652,7795
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Cardiomegaly,14731,2292,1718,3299,574,9140
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Lung Opacity,14731,7772,6299,3687,1473,3272
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Lung Lesion,14731,687,497,4326,190,9718
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Edema,14731,4809,3989,3313,820,6609
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Consolidation,14731,2995,2440,6763,555,4973
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Pneumonia,14731,1509,973,4061,536,9161
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Atelectasis,14731,4978,3971,5297,1007,4456
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Pneumothorax,14731,1708,1169,2767,539,10256
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Pleural Effusion,14731,7322,6091,2269,1231,5140
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Pleural Other,14731,336,254,4985,82,9410
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Fracture,14731,600,371,4214,229,9917
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,60-79,Support Devices,14731,8438,6738,1831,1700,4462
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,No Finding,6300,211,121,702,90,5387
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Enlarged Cardiomediastinum,6300,661,395,2595,266,3044
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Cardiomegaly,6300,1478,1224,2003,254,2819
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Lung Opacity,6300,3766,3174,1530,592,1004
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Lung Lesion,6300,313,212,2054,101,3933
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Edema,6300,2569,2255,1681,314,2050
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Consolidation,6300,1401,1156,3185,245,1714
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Pneumonia,6300,938,675,2354,263,3008
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Atelectasis,6300,2080,1687,2466,393,1754
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Pneumothorax,6300,385,209,812,176,5103
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Pleural Effusion,6300,3263,2790,1051,473,1986
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Pleural Other,6300,194,152,2525,42,3581
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Fracture,6300,359,244,2098,115,3843
+effb4_seed42_uones_frontal_pw50_esauc_reg,age_group,80+,Support Devices,6300,3003,2413,799,590,2498
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,No Finding,31923,2303,1734,5043,569,24577
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Enlarged Cardiomediastinum,31923,3142,1653,10447,1489,18334
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Cardiomegaly,31923,5278,4071,7090,1207,19555
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Lung Opacity,31923,17206,14116,7824,3090,6893
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Lung Lesion,31923,1114,676,7100,438,23709
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Edema,31923,11683,9743,7777,1940,12463
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Consolidation,31923,6555,5317,14498,1238,10870
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Pneumonia,31923,3389,2184,8447,1205,20087
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Atelectasis,31923,10564,8407,11654,2157,9705
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Pneumothorax,31923,3533,2458,6471,1075,21919
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Pleural Effusion,31923,15169,12571,5074,2598,11680
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Pleural Other,31923,501,320,7702,181,23720
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Fracture,31923,1349,882,8246,467,22328
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,AP,Support Devices,31923,19580,16218,4424,3362,7919
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,No Finding,5796,1072,997,2221,75,2503
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Enlarged Cardiomediastinum,5796,681,395,2357,286,2758
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Cardiomegaly,5796,821,588,926,233,4049
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Lung Opacity,5796,2096,939,684,1157,3016
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Lung Lesion,5796,475,389,3519,86,1802
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Edema,5796,503,230,214,273,5079
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Consolidation,5796,825,488,1477,337,3494
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Pneumonia,5796,682,476,1743,206,3371
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Atelectasis,5796,1297,796,1059,501,3440
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Pneumothorax,5796,436,229,863,207,4497
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Pleural Effusion,5796,1891,1269,445,622,3460
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Pleural Other,5796,344,319,3958,25,1494
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Fracture,5796,319,236,2670,83,2807
+effb4_seed42_uones_frontal_pw50_esauc_reg,view_group,PA,Support Devices,5796,1607,561,190,1046,3999

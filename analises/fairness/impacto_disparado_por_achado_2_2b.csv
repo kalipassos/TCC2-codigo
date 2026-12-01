@@ -1,0 +1,113 @@
+cenario,prop,achado,impacto_disparado
+2,0.0,No Finding,0.8523496
+2,0.0,Enlarged Cardiomediastinum,0.9867532
+2,0.0,Cardiomegaly,1.1694617
+2,0.0,Lung Opacity,1.0109782
+2,0.0,Lung Lesion,0.9597648
+2,0.0,Edema,1.0096027
+2,0.0,Consolidation,0.99505687
+2,0.0,Pneumonia,0.91931176
+2,0.0,Atelectasis,0.96145356
+2,0.0,Pneumothorax,0.92761755
+2,0.0,Pleural Effusion,1.1444132
+2,0.0,Pleural Other,1.0195625
+2,0.0,Fracture,0.73854816
+2,0.0,Support Devices,1.0269603
+2,0.25,No Finding,0.9927117
+2,0.25,Enlarged Cardiomediastinum,0.96594745
+2,0.25,Cardiomegaly,1.0685658
+2,0.25,Lung Opacity,1.0007305
+2,0.25,Lung Lesion,0.9801793
+2,0.25,Edema,1.0135251
+2,0.25,Consolidation,0.9978336
+2,0.25,Pneumonia,0.9715397
+2,0.25,Atelectasis,0.97556853
+2,0.25,Pneumothorax,0.8631686
+2,0.25,Pleural Effusion,1.0664947
+2,0.25,Pleural Other,0.93674654
+2,0.25,Fracture,0.7182372
+2,0.25,Support Devices,0.9754917
+2,0.5,No Finding,0.9802008
+2,0.5,Enlarged Cardiomediastinum,0.9341816
+2,0.5,Cardiomegaly,1.0767609
+2,0.5,Lung Opacity,1.0085063
+2,0.5,Lung Lesion,0.9848418
+2,0.5,Edema,1.0232055
+2,0.5,Consolidation,1.0107452
+2,0.5,Pneumonia,0.9826939
+2,0.5,Atelectasis,0.9765067
+2,0.5,Pneumothorax,0.85165286
+2,0.5,Pleural Effusion,1.0663687
+2,0.5,Pleural Other,0.9019106
+2,0.5,Fracture,0.71959704
+2,0.5,Support Devices,0.97754043
+2,0.75,No Finding,0.98697734
+2,0.75,Enlarged Cardiomediastinum,0.93475556
+2,0.75,Cardiomegaly,1.1146994
+2,0.75,Lung Opacity,1.0131042
+2,0.75,Lung Lesion,0.9585965
+2,0.75,Edema,1.034801
+2,0.75,Consolidation,1.0210396
+2,0.75,Pneumonia,0.9741649
+2,0.75,Atelectasis,0.99437654
+2,0.75,Pneumothorax,0.85625494
+2,0.75,Pleural Effusion,1.0644642
+2,0.75,Pleural Other,0.9395737
+2,0.75,Fracture,0.6971294
+2,0.75,Support Devices,0.97952145
+2,1.0,No Finding,0.91969144
+2,1.0,Enlarged Cardiomediastinum,0.99969906
+2,1.0,Cardiomegaly,1.2013085
+2,1.0,Lung Opacity,1.0505161
+2,1.0,Lung Lesion,0.85828555
+2,1.0,Edema,1.0523535
+2,1.0,Consolidation,1.0218947
+2,1.0,Pneumonia,0.9536666
+2,1.0,Atelectasis,0.99698406
+2,1.0,Pneumothorax,0.8917473
+2,1.0,Pleural Effusion,1.1042504
+2,1.0,Pleural Other,0.9661295
+2,1.0,Fracture,0.7975693
+2,1.0,Support Devices,1.0493886
+2b,0.0,No Finding,0.34060675
+2b,0.0,Enlarged Cardiomediastinum,1.2798779
+2b,0.0,Cardiomegaly,1.3832135
+2b,0.0,Lung Opacity,1.4000242
+2b,0.0,Lung Lesion,1.1600847
+2b,0.0,Edema,1.2877018
+2b,0.0,Consolidation,1.3017037
+2b,0.0,Pneumonia,1.4173568
+2b,0.0,Atelectasis,1.0816169
+2b,0.0,Pneumothorax,1.3655144
+2b,0.0,Pleural Effusion,1.3727918
+2b,0.0,Pleural Other,1.5598954
+2b,0.0,Fracture,0.91374665
+2b,0.0,Support Devices,1.1370826
+2b,0.5,No Finding,0.3672499
+2b,0.5,Enlarged Cardiomediastinum,1.197991
+2b,0.5,Cardiomegaly,1.8677558
+2b,0.5,Lung Opacity,1.3502105
+2b,0.5,Lung Lesion,1.1339741
+2b,0.5,Edema,1.4204056
+2b,0.5,Consolidation,1.3631647
+2b,0.5,Pneumonia,1.5652788
+2b,0.5,Atelectasis,1.129294
+2b,0.5,Pneumothorax,0.75421804
+2b,0.5,Pleural Effusion,1.3350077
+2b,0.5,Pleural Other,1.4995492
+2b,0.5,Fracture,1.1692098
+2b,0.5,Support Devices,0.8387317
+2b,1.0,No Finding,0.4649034
+2b,1.0,Enlarged Cardiomediastinum,0.9946424
+2b,1.0,Cardiomegaly,1.5595776
+2b,1.0,Lung Opacity,1.302598
+2b,1.0,Lung Lesion,1.0260882
+2b,1.0,Edema,1.3467996
+2b,1.0,Consolidation,1.2812942
+2b,1.0,Pneumonia,1.4705324
+2b,1.0,Atelectasis,1.0060154
+2b,1.0,Pneumothorax,0.85356826
+2b,1.0,Pleural Effusion,1.2396023
+2b,1.0,Pleural Other,1.1137403
+2b,1.0,Fracture,1.2721207
+2b,1.0,Support Devices,0.9819164

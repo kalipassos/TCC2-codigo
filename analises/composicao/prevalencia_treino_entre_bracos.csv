@@ -1,0 +1,29 @@
+cenario,achado,prev_min,prev_max,smd_extremos
+Cenário 2 (sexo),No Finding,0.086,0.089,0.0070598251673595095
+Cenário 2 (sexo),Enlarged Cardiomediastinum,0.098,0.106,-0.023080637293079152
+Cenário 2 (sexo),Cardiomegaly,0.149,0.157,-0.013834368709331602
+Cenário 2 (sexo),Lung Opacity,0.517,0.521,0.0040032118643897495
+Cenário 2 (sexo),Lung Lesion,0.038,0.044,0.030262146437350985
+Cenário 2 (sexo),Edema,0.315,0.33,0.03209428170959645
+Cenário 2 (sexo),Consolidation,0.191,0.198,0.01768570775099013
+Cenário 2 (sexo),Pneumonia,0.102,0.112,0.029178747240082
+Cenário 2 (sexo),Atelectasis,0.308,0.317,-0.015115741129230838
+Cenário 2 (sexo),Pneumothorax,0.106,0.112,-0.01925392489145194
+Cenário 2 (sexo),Pleural Effusion,0.445,0.454,0.0040177980886416985
+Cenário 2 (sexo),Pleural Other,0.02,0.022,0.0
+Cenário 2 (sexo),Fracture,0.035,0.045,-0.05104765608901556
+Cenário 2 (sexo),Support Devices,0.554,0.583,-0.05857719307744771
+Cenário 2b (idade),No Finding,0.038,0.107,-0.2684733447177544
+Cenário 2b (idade),Enlarged Cardiomediastinum,0.097,0.109,0.039486718140836465
+Cenário 2b (idade),Cardiomegaly,0.122,0.228,0.2817256468548537
+Cenário 2b (idade),Lung Opacity,0.495,0.575,0.16091173426551267
+Cenário 2b (idade),Lung Lesion,0.041,0.046,0.02451407493577132
+Cenário 2b (idade),Edema,0.295,0.407,0.23629375603817157
+Cenário 2b (idade),Consolidation,0.186,0.218,0.07976603042519083
+Cenário 2b (idade),Pneumonia,0.1,0.142,0.12905190049362406
+Cenário 2b (idade),Atelectasis,0.305,0.332,0.05797737089359642
+Cenário 2b (idade),Pneumothorax,0.067,0.116,-0.17056767725897481
+Cenário 2b (idade),Pleural Effusion,0.427,0.521,0.1890942398060586
+Cenário 2b (idade),Pleural Other,0.019,0.032,0.08253760300924019
+Cenário 2b (idade),Fracture,0.039,0.051,0.057910229098567585
+Cenário 2b (idade),Support Devices,0.458,0.607,-0.3020172720156513

@@ -1,0 +1,5 @@
+ordem,base,arch,seed,degrau,cenario2b_prop,cenario2b_rep,incerteza,reponderar,bloco,obrigatorio,limite_pacientes,max_epocas_teste,horas_est
+1,chexpert,effb0,42,E2,,,zeros,,teste_d,sim,2000,1,0.05
+2,brax,dinov3_vitb16,42,E0,,,,,teste_d,sim,2000,1,0.05
+3,brax,effb0,42,E4,,,,sexo,teste_d,sim,2000,1,0.05
+4,chexpert,effb0,42,E0,0.5,0,,,teste_d,sim,,1,0.1

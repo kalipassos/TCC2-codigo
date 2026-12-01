@@ -1,0 +1,7 @@
+base,conjunto,linhas,iguais_referencia,No Finding,Enlarged Cardiomediastinum,Cardiomegaly,Lung Opacity,Lung Lesion,Edema,Consolidation,Pneumonia,Atelectasis,Pneumothorax,Pleural Effusion,Pleural Other,Fracture,Support Devices
+chexpert,test,37722,True,0,1984,1345,844,222,2337,4880,3158,5947,536,1882,343,97,190
+chexpert,val,18343,True,0,1038,686,407,109,1113,2385,1602,2950,243,939,165,58,82
+chexpert,train,134962,,0,7264,4676,3180,777,8368,17116,11221,20966,1929,6757,1304,344,643
+brax,test,3892,True,0,0,0,2,2,0,0,0,0,0,0,0,0,0
+brax,val,1889,True,0,0,0,1,1,0,0,0,0,0,0,0,0,0
+brax,train,13528,,0,1,0,4,5,0,0,0,0,0,0,0,0,0

@@ -1,0 +1,7 @@
+ordem,base,arch,seed,degrau,cenario2_prop,cenario2_rep,cenario2b_prop,cenario2b_rep,incerteza,reponderar,saida,bloco,horas_est,obrigatorio
+1,brax,effb0,42,E5,,,,,,,$TCC2_TRABALHO/ablacao/bloco_e5/brax,E5,0.3,sim
+2,brax,effb0,43,E5,,,,,,,$TCC2_TRABALHO/ablacao/bloco_e5/brax,E5,0.3,sim
+3,brax,effb0,44,E5,,,,,,,$TCC2_TRABALHO/ablacao/bloco_e5/brax,E5,0.3,sim
+4,chexpert,effb0,42,E5,,,,,,,$TCC2_TRABALHO/ablacao/bloco_e5/chexpert,E5,1.2,sim
+5,chexpert,effb0,43,E5,,,,,,,$TCC2_TRABALHO/ablacao/bloco_e5/chexpert,E5,1.2,sim
+6,chexpert,effb0,44,E5,,,,,,,$TCC2_TRABALHO/ablacao/bloco_e5/chexpert,E5,1.2,sim

@@ -1,0 +1,21 @@
+achado,sexo,imagens,positivos
+No Finding,Female,1975,1554
+No Finding,Male,1917,1475
+Cardiomegaly,Female,1975,139
+Cardiomegaly,Male,1917,136
+Lung Opacity,Female,1975,130
+Lung Opacity,Male,1917,153
+Lung Lesion,Female,1975,49
+Lung Lesion,Male,1917,65
+Consolidation,Female,1975,101
+Consolidation,Male,1917,112
+Pneumonia,Female,1975,20
+Pneumonia,Male,1917,19
+Atelectasis,Female,1975,97
+Atelectasis,Male,1917,127
+Pleural Effusion,Female,1975,42
+Pleural Effusion,Male,1917,50
+Fracture,Female,1975,15
+Fracture,Male,1917,25
+Support Devices,Female,1975,616
+Support Devices,Male,1917,521

@@ -1,0 +1,22 @@
+modelo,fator,estrato,doentes_fem,doentes_masc,pct_fem,entra_na_padronizacao
+DINOv3 ViT-B/16,fabricante,F1,36,43,45.56962025316456,True
+DINOv3 ViT-B/16,fabricante,F2,48,40,54.54545454545454,True
+DINOv3 ViT-B/16,fabricante,F3,103,122,45.77777777777778,True
+DINOv3 ViT-B/16,fabricante,F5,147,165,47.11538461538461,True
+DINOv3 ViT-B/16,fabricante,F6,87,72,54.71698113207547,True
+DINOv3 ViT-B/16,incidencia,AP,106,117,47.53363228699551,True
+DINOv3 ViT-B/16,incidencia,PA,315,325,49.21875,True
+EfficientNet-B0,fabricante,F1,36,43,45.56962025316456,True
+EfficientNet-B0,fabricante,F2,48,40,54.54545454545454,True
+EfficientNet-B0,fabricante,F3,103,122,45.77777777777778,True
+EfficientNet-B0,fabricante,F5,147,165,47.11538461538461,True
+EfficientNet-B0,fabricante,F6,87,72,54.71698113207547,True
+EfficientNet-B0,incidencia,AP,106,117,47.53363228699551,True
+EfficientNet-B0,incidencia,PA,315,325,49.21875,True
+EfficientNet-B4,fabricante,F1,36,43,45.56962025316456,True
+EfficientNet-B4,fabricante,F2,48,40,54.54545454545454,True
+EfficientNet-B4,fabricante,F3,103,122,45.77777777777778,True
+EfficientNet-B4,fabricante,F5,147,165,47.11538461538461,True
+EfficientNet-B4,fabricante,F6,87,72,54.71698113207547,True
+EfficientNet-B4,incidencia,AP,106,117,47.53363228699551,True
+EfficientNet-B4,incidencia,PA,315,325,49.21875,True

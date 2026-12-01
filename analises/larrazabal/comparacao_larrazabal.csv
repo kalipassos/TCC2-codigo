@@ -1,0 +1,9 @@
+fonte,base,modelo,repeticoes,achado,teste,auc_0pct_fem,auc_50pct_fem,auc_100pct_fem,perda_quando_ausente,observacao
+Larrazabal 2020 Fig.1,NIH ChestX-ray14,DenseNet-121,20,Atelectasis,homens,0.844,0.844,0.830,-0.014,médias (losango) lidas da figura; precisão ±0.005
+Larrazabal 2020 Fig.1,NIH ChestX-ray14,DenseNet-121,20,Atelectasis,mulheres,0.809,0.832,0.835,-0.023,médias (losango) lidas da figura; precisão ±0.005
+Larrazabal 2020 Fig.1,NIH ChestX-ray14,DenseNet-121,20,Pneumothorax,homens,0.843,0.837,0.806,-0.031,médias (losango) lidas da figura; precisão ±0.005
+Larrazabal 2020 Fig.1,NIH ChestX-ray14,DenseNet-121,20,Pneumothorax,mulheres,0.703,0.745,0.748,-0.042,médias (losango) lidas da figura; precisão ±0.005
+Este trabalho (Cenário 2),CheXpert,EfficientNet-B0,5,Atelectasis,homens,0.6712,0.6702,0.6671,-0.0031,chexpert_larrazabal/estatistica/por_achado.csv
+Este trabalho (Cenário 2),CheXpert,EfficientNet-B0,5,Atelectasis,mulheres,0.6596,0.6629,0.6630,-0.0032,chexpert_larrazabal/estatistica/por_achado.csv
+Este trabalho (Cenário 2),CheXpert,EfficientNet-B0,5,Pneumothorax,homens,0.7490,0.7428,0.7266,-0.0162,chexpert_larrazabal/estatistica/por_achado.csv
+Este trabalho (Cenário 2),CheXpert,EfficientNet-B0,5,Pneumothorax,mulheres,0.7475,0.7575,0.7583,-0.0100,chexpert_larrazabal/estatistica/por_achado.csv

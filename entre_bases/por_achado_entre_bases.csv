@@ -1,0 +1,49 @@
+arch,teste,treino,achado,n_pos,auc
+effb0,chexpert,chexpert,No Finding,3375,0.8674644806975432
+effb0,chexpert,chexpert,Enlarged Cardiomediastinum,3823,0.623059867869099
+effb0,chexpert,chexpert,Cardiomegaly,6101,0.8300810936793755
+effb0,chexpert,chexpert,Lung Opacity,19302,0.715079672255529
+effb0,chexpert,chexpert,Lung Lesion,1589,0.7492743881308229
+effb0,chexpert,chexpert,Edema,12187,0.826422083616402
+effb0,chexpert,chexpert,Consolidation,7380,0.6718567767379605
+effb0,chexpert,chexpert,Pneumonia,4071,0.7318134559373562
+effb0,chexpert,chexpert,Atelectasis,11862,0.6947187986020729
+effb0,chexpert,chexpert,Pneumothorax,3969,0.7973114519939988
+effb0,chexpert,chexpert,Pleural Effusion,17061,0.8435993929156699
+effb0,chexpert,chexpert,Pleural Other,846,0.7810941601743957
+effb0,chexpert,chexpert,Fracture,1669,0.737510743495151
+effb0,chexpert,chexpert,Support Devices,21187,0.8186811997343796
+effb0,chexpert,brax,No Finding,3375,0.5165095533708804
+effb0,chexpert,brax,Enlarged Cardiomediastinum,3823,0.5115461775068663
+effb0,chexpert,brax,Cardiomegaly,6101,0.5719191248467542
+effb0,chexpert,brax,Lung Opacity,19302,0.4966026836597244
+effb0,chexpert,brax,Lung Lesion,1589,0.6349639382940485
+effb0,chexpert,brax,Edema,12187,0.49837286290981914
+effb0,chexpert,brax,Consolidation,7380,0.4847845603480753
+effb0,chexpert,brax,Pneumonia,4071,0.5771291705010717
+effb0,chexpert,brax,Atelectasis,11862,0.5053962066080107
+effb0,chexpert,brax,Pneumothorax,3969,0.5534338513340027
+effb0,chexpert,brax,Pleural Effusion,17061,0.6135702078144305
+effb0,chexpert,brax,Pleural Other,846,0.5896551396963359
+effb0,chexpert,brax,Fracture,1669,0.5368402191055619
+effb0,chexpert,brax,Support Devices,21187,0.6788134084823512
+effb0,brax,chexpert,No Finding,3029,0.6167195289107572
+effb0,brax,chexpert,Cardiomegaly,275,0.7809279412873552
+effb0,brax,chexpert,Lung Opacity,283,0.6406740314506235
+effb0,brax,chexpert,Lung Lesion,114,0.5334484968376473
+effb0,brax,chexpert,Consolidation,213,0.6205082264904094
+effb0,brax,chexpert,Pneumonia,39,0.7223775013808754
+effb0,brax,chexpert,Atelectasis,224,0.6642535831126344
+effb0,brax,chexpert,Pleural Effusion,92,0.7959110411899314
+effb0,brax,chexpert,Fracture,40,0.6342906282450675
+effb0,brax,chexpert,Support Devices,1137,0.7445675648497095
+effb0,brax,brax,No Finding,3029,0.7893420764207868
+effb0,brax,brax,Cardiomegaly,275,0.8918636740643929
+effb0,brax,brax,Lung Opacity,283,0.7664309974964434
+effb0,brax,brax,Lung Lesion,114,0.6939541482080002
+effb0,brax,brax,Consolidation,213,0.8425941168438555
+effb0,brax,brax,Pneumonia,39,0.8593470289551265
+effb0,brax,brax,Atelectasis,224,0.8184613062782364
+effb0,brax,brax,Pleural Effusion,92,0.8335612128146453
+effb0,brax,brax,Fracture,40,0.7065874870197301
+effb0,brax,brax,Support Devices,1137,0.8939138401914166

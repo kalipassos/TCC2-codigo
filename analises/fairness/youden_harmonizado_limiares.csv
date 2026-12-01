@@ -1,0 +1,73 @@
+base,treino,achado,equidade,roc_curve,diferenca
+BRAX,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Atelectasis,0.31605256,0.31605256,0.0
+BRAX,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Cardiomegaly,0.30673468,0.30673468,0.0
+BRAX,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Consolidation,0.49949887,0.49949887,0.0
+BRAX,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Fracture,0.34466398,0.34466398,0.0
+BRAX,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Lung Lesion,0.504013,0.504013,0.0
+BRAX,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Lung Opacity,0.37341872,0.37341872,0.0
+BRAX,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,No Finding,0.5627172,0.5627172,0.0
+BRAX,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Pleural Effusion,0.33676714,0.33676714,0.0
+BRAX,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Pneumonia,0.27717942,0.27717942,0.0
+BRAX,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Support Devices,0.5767208,0.5767208,0.0
+BRAX,effb0_seed42_uones_frontal_pw50_esauc_reg,Atelectasis,0.50794154,0.50794154,0.0
+BRAX,effb0_seed42_uones_frontal_pw50_esauc_reg,Cardiomegaly,0.41359556,0.29665425,-0.11694130999999997
+BRAX,effb0_seed42_uones_frontal_pw50_esauc_reg,Consolidation,0.6512439,0.6512439,0.0
+BRAX,effb0_seed42_uones_frontal_pw50_esauc_reg,Fracture,0.25183168,0.25183168,0.0
+BRAX,effb0_seed42_uones_frontal_pw50_esauc_reg,Lung Lesion,0.44546923,0.44546923,0.0
+BRAX,effb0_seed42_uones_frontal_pw50_esauc_reg,Lung Opacity,0.46952027,0.46952027,0.0
+BRAX,effb0_seed42_uones_frontal_pw50_esauc_reg,No Finding,0.4904568,0.4904568,0.0
+BRAX,effb0_seed42_uones_frontal_pw50_esauc_reg,Pleural Effusion,0.501915,0.501915,0.0
+BRAX,effb0_seed42_uones_frontal_pw50_esauc_reg,Pneumonia,0.23196201,0.23196201,0.0
+BRAX,effb0_seed42_uones_frontal_pw50_esauc_reg,Support Devices,0.46955067,0.46955067,0.0
+BRAX,effb4_seed42_uones_frontal_pw50_esauc_reg,Atelectasis,0.33785862,0.33785862,0.0
+BRAX,effb4_seed42_uones_frontal_pw50_esauc_reg,Cardiomegaly,0.5296892,0.5296892,0.0
+BRAX,effb4_seed42_uones_frontal_pw50_esauc_reg,Consolidation,0.59490436,0.59490436,0.0
+BRAX,effb4_seed42_uones_frontal_pw50_esauc_reg,Fracture,0.19728975,0.19728975,0.0
+BRAX,effb4_seed42_uones_frontal_pw50_esauc_reg,Lung Lesion,0.49617967,0.49617967,0.0
+BRAX,effb4_seed42_uones_frontal_pw50_esauc_reg,Lung Opacity,0.48585886,0.48585886,0.0
+BRAX,effb4_seed42_uones_frontal_pw50_esauc_reg,No Finding,0.52217174,0.52217174,0.0
+BRAX,effb4_seed42_uones_frontal_pw50_esauc_reg,Pleural Effusion,0.48367894,0.48367894,0.0
+BRAX,effb4_seed42_uones_frontal_pw50_esauc_reg,Pneumonia,0.4855692,0.4855692,0.0
+BRAX,effb4_seed42_uones_frontal_pw50_esauc_reg,Support Devices,0.3426815,0.3426815,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Atelectasis,0.4523545,0.4523545,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Cardiomegaly,0.37239107,0.37239107,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Consolidation,0.46141115,0.46141115,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Edema,0.42966864,0.43038675,0.000718109999999994
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Enlarged Cardiomediastinum,0.47234878,0.47234878,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Fracture,0.6167627,0.6167627,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Lung Lesion,0.47382462,0.47382462,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Lung Opacity,0.47502688,0.47502688,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,No Finding,0.5463751,0.5463751,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Pleural Effusion,0.458379,0.458379,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Pleural Other,0.33928013,0.33928013,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Pneumonia,0.5222783,0.5222783,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Pneumothorax,0.49359548,0.49359548,0.0
+CheXpert,dinov3_vitb16_seed42_uones_frontal_pw50_esauc_reg,Support Devices,0.41117,0.4112291,5.9100000000034125e-05
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Atelectasis,0.5101152,0.5101152,0.0
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Cardiomegaly,0.4690338,0.4690338,0.0
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Consolidation,0.48559967,0.48559967,0.0
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Edema,0.5246991,0.5228113,-0.001887799999999995
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Enlarged Cardiomediastinum,0.45181018,0.45753053,0.005720349999999985
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Fracture,0.41970742,0.41970742,0.0
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Lung Lesion,0.48459348,0.48459348,0.0
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Lung Opacity,0.5080559,0.5080559,0.0
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,No Finding,0.5170527,0.5170527,0.0
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Pleural Effusion,0.45553166,0.463596,0.008064340000000003
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Pleural Other,0.199308,0.199308,0.0
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Pneumonia,0.5154141,0.5154141,0.0
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Pneumothorax,0.45504722,0.45504722,0.0
+CheXpert,effb0_seed42_uones_frontal_pw50_esauc_reg,Support Devices,0.4837856,0.4839075,0.00012190000000000811
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Atelectasis,0.45937926,0.45937926,0.0
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Cardiomegaly,0.500103,0.500103,0.0
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Consolidation,0.45959154,0.45959154,0.0
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Edema,0.49610913,0.49610913,0.0
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Enlarged Cardiomediastinum,0.51160985,0.51160985,0.0
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Fracture,0.44381136,0.44381136,0.0
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Lung Lesion,0.50443256,0.50443256,0.0
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Lung Opacity,0.47907713,0.4790467,-3.0430000000025714e-05
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,No Finding,0.48449442,0.48449442,0.0
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Pleural Effusion,0.47580317,0.47557488,-0.00022829000000001987
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Pleural Other,0.38116196,0.38116196,0.0
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Pneumonia,0.4975052,0.4975052,0.0
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Pneumothorax,0.47868118,0.47868118,0.0
+CheXpert,effb4_seed42_uones_frontal_pw50_esauc_reg,Support Devices,0.43482125,0.43500128,0.0001800299999999977

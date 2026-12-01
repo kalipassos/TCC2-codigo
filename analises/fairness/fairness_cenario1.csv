@@ -1,0 +1,607 @@
+base,modelo,atributo,grupo,metrica,valor,n_achados
+CheXpert,ViT,sex,Female,TPR,0.7490127712137831,14
+CheXpert,ViT,sex,Female,FPR,0.3287109608146708,14
+CheXpert,ViT,sex,Female,FNR,0.2509872287862168,14
+CheXpert,ViT,sex,Female,especificidade,0.6712890391853292,14
+CheXpert,ViT,sex,Female,precisao,0.35114305483587127,14
+CheXpert,ViT,sex,Female,F1,0.43928329639947145,14
+CheXpert,ViT,sex,Female,TPP,0.42201843200698025,14
+CheXpert,ViT,sex,Female,subdiagnostico_NF,0.1945010899374165,1
+CheXpert,ViT,sex,Male,TPR,0.758178959506005,14
+CheXpert,ViT,sex,Male,FPR,0.34087996270290527,14
+CheXpert,ViT,sex,Male,FNR,0.24182104049399505,14
+CheXpert,ViT,sex,Male,especificidade,0.6591200372970947,14
+CheXpert,ViT,sex,Male,precisao,0.35253317070328977,14
+CheXpert,ViT,sex,Male,F1,0.4393183249979088,14
+CheXpert,ViT,sex,Male,TPP,0.43459955332796635,14
+CheXpert,ViT,sex,Male,subdiagnostico_NF,0.18274868329524,1
+CheXpert,ViT,sex,Female − Male,paridade_demografica,-0.012581121320986183,14
+CheXpert,ViT,sex,Female / Male,impacto_disparado,0.960257359200126,14
+CheXpert,ViT,sex,Female − Male,igualdade_oportunidade,-0.009166188292221782,14
+CheXpert,ViT,sex,Female − Male,equalized_odds,0.034093527048830966,14
+CheXpert,ViT,sex,Female − Male,dif_FPR,-0.012169001888234497,14
+CheXpert,ViT,sex,Female − Male,dif_precisao,-0.0013901158674184707,14
+CheXpert,ViT,sex,Female − Male,dif_F1,-3.5028598437448844e-05,14
+CheXpert,ViT,sex,Female / Male,achados_fora_regra_4_5,1.0,14
+CheXpert,ViT,sex,Female − Male,dif_subdiagnostico_NF,0.0117524066421765,1
+CheXpert,ViT,age_group,0-19,TPR,0.6872318944236162,13
+CheXpert,ViT,age_group,0-19,FPR,0.2766156219530359,13
+CheXpert,ViT,age_group,0-19,FNR,0.3127681055763837,13
+CheXpert,ViT,age_group,0-19,especificidade,0.7233843780469639,13
+CheXpert,ViT,age_group,0-19,precisao,0.3782945941536177,13
+CheXpert,ViT,age_group,0-19,F1,0.4485530726984281,13
+CheXpert,ViT,age_group,0-19,TPP,0.36367643817500556,13
+CheXpert,ViT,age_group,0-19,subdiagnostico_NF,0.33574007220216606,1
+CheXpert,ViT,age_group,20-39,TPR,0.7172668217938197,13
+CheXpert,ViT,age_group,20-39,FPR,0.28531981765577413,13
+CheXpert,ViT,age_group,20-39,FNR,0.28273317820618027,13
+CheXpert,ViT,age_group,20-39,especificidade,0.7146801823442259,13
+CheXpert,ViT,age_group,20-39,precisao,0.3809231527511262,13
+CheXpert,ViT,age_group,20-39,F1,0.46295245058510115,13
+CheXpert,ViT,age_group,20-39,TPP,0.38352863352863353,13
+CheXpert,ViT,age_group,20-39,subdiagnostico_NF,0.2921933085501859,1
+CheXpert,ViT,age_group,40-59,TPR,0.7375677233646611,13
+CheXpert,ViT,age_group,40-59,FPR,0.31401807547793126,13
+CheXpert,ViT,age_group,40-59,FNR,0.26243227663533886,13
+CheXpert,ViT,age_group,40-59,especificidade,0.6859819245220687,13
+CheXpert,ViT,age_group,40-59,precisao,0.374004890956541,13
+CheXpert,ViT,age_group,40-59,F1,0.46075031210133316,13
+CheXpert,ViT,age_group,40-59,TPP,0.4114290317816238,13
+CheXpert,ViT,age_group,40-59,subdiagnostico_NF,0.23410944100599274,1
+CheXpert,ViT,age_group,60-79,TPR,0.7541483686930985,13
+CheXpert,ViT,age_group,60-79,FPR,0.3519983028878153,13
+CheXpert,ViT,age_group,60-79,FNR,0.2458516313069015,13
+CheXpert,ViT,age_group,60-79,especificidade,0.6480016971121848,13
+CheXpert,ViT,age_group,60-79,precisao,0.3711566574697607,13
+CheXpert,ViT,age_group,60-79,F1,0.4628177893555608,13
+CheXpert,ViT,age_group,60-79,TPP,0.4503584800238117,13
+CheXpert,ViT,age_group,60-79,subdiagnostico_NF,0.153482966514128,1
+CheXpert,ViT,age_group,80+,TPR,0.7434161417502273,13
+CheXpert,ViT,age_group,80+,FPR,0.3912591464431945,13
+CheXpert,ViT,age_group,80+,FNR,0.2565838582497728,13
+CheXpert,ViT,age_group,80+,especificidade,0.6087408535568056,13
+CheXpert,ViT,age_group,80+,precisao,0.36315739038991207,13
+CheXpert,ViT,age_group,80+,F1,0.45462046457203986,13
+CheXpert,ViT,age_group,80+,TPP,0.48634920634920636,13
+CheXpert,ViT,age_group,80+,subdiagnostico_NF,0.11101987190014781,1
+CheXpert,ViT,age_group,0-19 − 40-59,paridade_demografica,-0.047752593606618335,13
+CheXpert,ViT,age_group,0-19 / 40-59,impacto_disparado,0.8597165686567747,13
+CheXpert,ViT,age_group,0-19 − 40-59,igualdade_oportunidade,-0.05033582894104481,13
+CheXpert,ViT,age_group,0-19 − 40-59,equalized_odds,0.14065465634034385,13
+CheXpert,ViT,age_group,0-19 − 40-59,dif_FPR,-0.03740245352489532,13
+CheXpert,ViT,age_group,0-19 − 40-59,dif_precisao,0.004289703197076649,13
+CheXpert,ViT,age_group,0-19 − 40-59,dif_F1,-0.012197239402905014,13
+CheXpert,ViT,age_group,0-19 / 40-59,achados_fora_regra_4_5,8.0,13
+CheXpert,ViT,age_group,0-19 − 40-59,dif_subdiagnostico_NF,0.10163063119617333,1
+CheXpert,ViT,age_group,20-39 − 40-59,paridade_demografica,-0.027900398252990337,13
+CheXpert,ViT,age_group,20-39 / 40-59,impacto_disparado,0.9325913714962649,13
+CheXpert,ViT,age_group,20-39 − 40-59,igualdade_oportunidade,-0.02030090157084147,13
+CheXpert,ViT,age_group,20-39 − 40-59,equalized_odds,0.07423212476506226,13
+CheXpert,ViT,age_group,20-39 − 40-59,dif_FPR,-0.02869825782215715,13
+CheXpert,ViT,age_group,20-39 − 40-59,dif_precisao,0.006918261794585123,13
+CheXpert,ViT,age_group,20-39 − 40-59,dif_F1,0.0022021384837680406,13
+CheXpert,ViT,age_group,20-39 / 40-59,achados_fora_regra_4_5,5.0,13
+CheXpert,ViT,age_group,20-39 − 40-59,dif_subdiagnostico_NF,0.058083867544193146,1
+CheXpert,ViT,age_group,60-79 − 40-59,paridade_demografica,0.03892944824218777,13
+CheXpert,ViT,age_group,60-79 / 40-59,impacto_disparado,1.0659252973110436,13
+CheXpert,ViT,age_group,60-79 − 40-59,igualdade_oportunidade,0.0165806453284374,13
+CheXpert,ViT,age_group,60-79 − 40-59,equalized_odds,0.07192707286136467,13
+CheXpert,ViT,age_group,60-79 − 40-59,dif_FPR,0.03798022740988395,13
+CheXpert,ViT,age_group,60-79 − 40-59,dif_precisao,-0.0028482334867803044,13
+CheXpert,ViT,age_group,60-79 − 40-59,dif_F1,0.0020674772542276934,13
+CheXpert,ViT,age_group,60-79 / 40-59,achados_fora_regra_4_5,1.0,13
+CheXpert,ViT,age_group,60-79 − 40-59,dif_subdiagnostico_NF,-0.08062647449186475,1
+CheXpert,ViT,age_group,80+ − 40-59,paridade_demografica,0.07492017456758247,13
+CheXpert,ViT,age_group,80+ / 40-59,impacto_disparado,1.107146847610177,13
+CheXpert,ViT,age_group,80+ − 40-59,igualdade_oportunidade,0.005848418385565994,13
+CheXpert,ViT,age_group,80+ − 40-59,equalized_odds,0.14776304796221046,13
+CheXpert,ViT,age_group,80+ − 40-59,dif_FPR,0.07724107096526324,13
+CheXpert,ViT,age_group,80+ − 40-59,dif_precisao,-0.010847500566628938,13
+CheXpert,ViT,age_group,80+ − 40-59,dif_F1,-0.006129847529293182,13
+CheXpert,ViT,age_group,80+ / 40-59,achados_fora_regra_4_5,8.0,13
+CheXpert,ViT,age_group,80+ − 40-59,dif_subdiagnostico_NF,-0.12308956910584493,1
+CheXpert,B0,sex,Female,TPR,0.7189093848439374,14
+CheXpert,B0,sex,Female,FPR,0.32304141091668487,14
+CheXpert,B0,sex,Female,FNR,0.28109061515606265,14
+CheXpert,B0,sex,Female,especificidade,0.6769585890833151,14
+CheXpert,B0,sex,Female,precisao,0.347459137227014,14
+CheXpert,B0,sex,Female,F1,0.42864567574462475,14
+CheXpert,B0,sex,Female,TPP,0.41189355243306125,14
+CheXpert,B0,sex,Female,subdiagnostico_NF,0.19942338794740172,1
+CheXpert,B0,sex,Male,TPR,0.7267223272769894,14
+CheXpert,B0,sex,Male,FPR,0.33306124705954526,14
+CheXpert,B0,sex,Male,FNR,0.2732776727230107,14
+CheXpert,B0,sex,Male,especificidade,0.6669387529404546,14
+CheXpert,B0,sex,Male,precisao,0.34887578502669864,14
+CheXpert,B0,sex,Male,F1,0.4298811337601247,14
+CheXpert,B0,sex,Male,TPP,0.42263419637987903,14
+CheXpert,B0,sex,Male,subdiagnostico_NF,0.19730696611348505,1
+CheXpert,B0,sex,Female − Male,paridade_demografica,-0.010740643946817717,14
+CheXpert,B0,sex,Female / Male,impacto_disparado,0.9664048883136555,14
+CheXpert,B0,sex,Female − Male,igualdade_oportunidade,-0.007812942433052052,14
+CheXpert,B0,sex,Female − Male,equalized_odds,0.02995240699711798,14
+CheXpert,B0,sex,Female − Male,dif_FPR,-0.010019836142860446,14
+CheXpert,B0,sex,Female − Male,dif_precisao,-0.0014166477996845398,14
+CheXpert,B0,sex,Female − Male,dif_F1,-0.0012354580154999215,14
+CheXpert,B0,sex,Female / Male,achados_fora_regra_4_5,1.0,14
+CheXpert,B0,sex,Female − Male,dif_subdiagnostico_NF,0.002116421833916665,1
+CheXpert,B0,age_group,0-19,TPR,0.6537077301048071,13
+CheXpert,B0,age_group,0-19,FPR,0.27012265158033366,13
+CheXpert,B0,age_group,0-19,FNR,0.34629226989519307,13
+CheXpert,B0,age_group,0-19,especificidade,0.7298773484196664,13
+CheXpert,B0,age_group,0-19,precisao,0.3637911401729017,13
+CheXpert,B0,age_group,0-19,F1,0.4281664017958784,13
+CheXpert,B0,age_group,0-19,TPP,0.34979061053559624,13
+CheXpert,B0,age_group,0-19,subdiagnostico_NF,0.33574007220216606,1
+CheXpert,B0,age_group,20-39,TPR,0.6800182083342798,13
+CheXpert,B0,age_group,20-39,FPR,0.2659812918608505,13
+CheXpert,B0,age_group,20-39,FNR,0.3199817916657202,13
+CheXpert,B0,age_group,20-39,especificidade,0.7340187081391496,13
+CheXpert,B0,age_group,20-39,precisao,0.38052039198052456,13
+CheXpert,B0,age_group,20-39,F1,0.45526722813268433,13
+CheXpert,B0,age_group,20-39,TPP,0.35991935991935986,13
+CheXpert,B0,age_group,20-39,subdiagnostico_NF,0.31053283767038414,1
+CheXpert,B0,age_group,40-59,TPR,0.7056105426756644,13
+CheXpert,B0,age_group,40-59,FPR,0.30434600034196985,13
+CheXpert,B0,age_group,40-59,FNR,0.2943894573243356,13
+CheXpert,B0,age_group,40-59,especificidade,0.6956539996580301,13
+CheXpert,B0,age_group,40-59,precisao,0.37120160762358645,13
+CheXpert,B0,age_group,40-59,F1,0.45083605683556527,13
+CheXpert,B0,age_group,40-59,TPP,0.398539146313627,13
+CheXpert,B0,age_group,40-59,subdiagnostico_NF,0.2480597308183515,1
+CheXpert,B0,age_group,60-79,TPR,0.7210958618639516,13
+CheXpert,B0,age_group,60-79,FPR,0.3466676243145782,13
+CheXpert,B0,age_group,60-79,FNR,0.2789041381360484,13
+CheXpert,B0,age_group,60-79,especificidade,0.6533323756854218,13
+CheXpert,B0,age_group,60-79,precisao,0.3657820263451329,13
+CheXpert,B0,age_group,60-79,F1,0.4504075403316474,13
+CheXpert,B0,age_group,60-79,TPP,0.4396902398395847,13
+CheXpert,B0,age_group,60-79,subdiagnostico_NF,0.1652502360717658,1
+CheXpert,B0,age_group,80+,TPR,0.7312810902714647,13
+CheXpert,B0,age_group,80+,FPR,0.3920664837455331,13
+CheXpert,B0,age_group,80+,FNR,0.26871890972853535,13
+CheXpert,B0,age_group,80+,especificidade,0.607933516254467,13
+CheXpert,B0,age_group,80+,precisao,0.36020586569071883,13
+CheXpert,B0,age_group,80+,F1,0.44753840201435807,13
+CheXpert,B0,age_group,80+,TPP,0.48150183150183157,13
+CheXpert,B0,age_group,80+,subdiagnostico_NF,0.10855641320413861,1
+CheXpert,B0,age_group,0-19 − 40-59,paridade_demografica,-0.048748535778030816,13
+CheXpert,B0,age_group,0-19 / 40-59,impacto_disparado,0.847830106412559,13
+CheXpert,B0,age_group,0-19 − 40-59,igualdade_oportunidade,-0.05190281257085746,13
+CheXpert,B0,age_group,0-19 − 40-59,equalized_odds,0.13344698518057177,13
+CheXpert,B0,age_group,0-19 − 40-59,dif_FPR,-0.03422334876163618,13
+CheXpert,B0,age_group,0-19 − 40-59,dif_precisao,-0.0074104674506847625,13
+CheXpert,B0,age_group,0-19 − 40-59,dif_F1,-0.022669655039686872,13
+CheXpert,B0,age_group,0-19 / 40-59,achados_fora_regra_4_5,9.0,13
+CheXpert,B0,age_group,0-19 − 40-59,dif_subdiagnostico_NF,0.08768034138381456,1
+CheXpert,B0,age_group,20-39 − 40-59,paridade_demografica,-0.0386197863942671,13
+CheXpert,B0,age_group,20-39 / 40-59,impacto_disparado,0.8998403331519272,13
+CheXpert,B0,age_group,20-39 − 40-59,igualdade_oportunidade,-0.025592334341384637,13
+CheXpert,B0,age_group,20-39 − 40-59,equalized_odds,0.07487027034807991,13
+CheXpert,B0,age_group,20-39 − 40-59,dif_FPR,-0.0383647084811192,13
+CheXpert,B0,age_group,20-39 − 40-59,dif_precisao,0.009318784356938085,13
+CheXpert,B0,age_group,20-39 − 40-59,dif_F1,0.00443117129711912,13
+CheXpert,B0,age_group,20-39 / 40-59,achados_fora_regra_4_5,6.0,13
+CheXpert,B0,age_group,20-39 − 40-59,dif_subdiagnostico_NF,0.06247310685203264,1
+CheXpert,B0,age_group,60-79 − 40-59,paridade_demografica,0.041151093525957735,13
+CheXpert,B0,age_group,60-79 / 40-59,impacto_disparado,1.0769272157936312,13
+CheXpert,B0,age_group,60-79 − 40-59,igualdade_oportunidade,0.01548531918828714,13
+CheXpert,B0,age_group,60-79 − 40-59,equalized_odds,0.07581289638493258,13
+CheXpert,B0,age_group,60-79 − 40-59,dif_FPR,0.04232162397260842,13
+CheXpert,B0,age_group,60-79 − 40-59,dif_precisao,-0.00541958127845354,13
+CheXpert,B0,age_group,60-79 − 40-59,dif_F1,-0.0004285165039177671,13
+CheXpert,B0,age_group,60-79 / 40-59,achados_fora_regra_4_5,2.0,13
+CheXpert,B0,age_group,60-79 − 40-59,dif_subdiagnostico_NF,-0.0828094947465857,1
+CheXpert,B0,age_group,80+ − 40-59,paridade_demografica,0.0829626851882045,13
+CheXpert,B0,age_group,80+ / 40-59,impacto_disparado,1.132673267166166,13
+CheXpert,B0,age_group,80+ − 40-59,igualdade_oportunidade,0.025670547595800206,13
+CheXpert,B0,age_group,80+ − 40-59,equalized_odds,0.13658483998304702,13
+CheXpert,B0,age_group,80+ − 40-59,dif_FPR,0.08772048340356325,13
+CheXpert,B0,age_group,80+ − 40-59,dif_precisao,-0.010995741932867667,13
+CheXpert,B0,age_group,80+ − 40-59,dif_F1,-0.0032976548212071966,13
+CheXpert,B0,age_group,80+ / 40-59,achados_fora_regra_4_5,10.0,13
+CheXpert,B0,age_group,80+ − 40-59,dif_subdiagnostico_NF,-0.1395033176142129,1
+CheXpert,B4,sex,Female,TPR,0.7279401297354365,14
+CheXpert,B4,sex,Female,FPR,0.324890154688342,14
+CheXpert,B4,sex,Female,FNR,0.2720598702645634,14
+CheXpert,B4,sex,Female,especificidade,0.6751098453116581,14
+CheXpert,B4,sex,Female,precisao,0.34672078716406673,14
+CheXpert,B4,sex,Female,F1,0.4342784458627826,14
+CheXpert,B4,sex,Female,TPP,0.4161243706033119,14
+CheXpert,B4,sex,Female,subdiagnostico_NF,0.21637015681035088,1
+CheXpert,B4,sex,Male,TPR,0.7400895175650214,14
+CheXpert,B4,sex,Male,FPR,0.3331897241270426,14
+CheXpert,B4,sex,Male,FNR,0.25991048243497866,14
+CheXpert,B4,sex,Male,especificidade,0.6668102758729575,14
+CheXpert,B4,sex,Male,precisao,0.3485447723929257,14
+CheXpert,B4,sex,Male,F1,0.4363515388417715,14
+CheXpert,B4,sex,Male,TPP,0.42472797153764247,14
+CheXpert,B4,sex,Male,subdiagnostico_NF,0.20813872602603598,1
+CheXpert,B4,sex,Female − Male,paridade_demografica,-0.008603600934330565,14
+CheXpert,B4,sex,Female / Male,impacto_disparado,0.9713487021029468,14
+CheXpert,B4,sex,Female − Male,igualdade_oportunidade,-0.012149387829584699,14
+CheXpert,B4,sex,Female − Male,equalized_odds,0.03315698648976401,14
+CheXpert,B4,sex,Female − Male,dif_FPR,-0.008299569438700648,14
+CheXpert,B4,sex,Female − Male,dif_precisao,-0.00182398522885904,14
+CheXpert,B4,sex,Female − Male,dif_F1,-0.002073092978988944,14
+CheXpert,B4,sex,Female / Male,achados_fora_regra_4_5,1.0,14
+CheXpert,B4,sex,Female − Male,dif_subdiagnostico_NF,0.008231430784314903,1
+CheXpert,B4,age_group,0-19,TPR,0.652922665732786,13
+CheXpert,B4,age_group,0-19,FPR,0.2605232068409009,13
+CheXpert,B4,age_group,0-19,FNR,0.3470773342672139,13
+CheXpert,B4,age_group,0-19,especificidade,0.739476793159099,13
+CheXpert,B4,age_group,0-19,precisao,0.3679774736249592,13
+CheXpert,B4,age_group,0-19,F1,0.43782263418473905,13
+CheXpert,B4,age_group,0-19,TPP,0.34295790169715673,13
+CheXpert,B4,age_group,0-19,subdiagnostico_NF,0.3862815884476534,1
+CheXpert,B4,age_group,20-39,TPR,0.6982475056161418,13
+CheXpert,B4,age_group,20-39,FPR,0.26784207011296374,13
+CheXpert,B4,age_group,20-39,FNR,0.30175249438385815,13
+CheXpert,B4,age_group,20-39,especificidade,0.7321579298870363,13
+CheXpert,B4,age_group,20-39,precisao,0.3793025470091038,13
+CheXpert,B4,age_group,20-39,F1,0.46130931294864436,13
+CheXpert,B4,age_group,20-39,TPP,0.36369936369936373,13
+CheXpert,B4,age_group,20-39,subdiagnostico_NF,0.33308550185873603,1
+CheXpert,B4,age_group,40-59,TPR,0.7160913819759588,13
+CheXpert,B4,age_group,40-59,FPR,0.3079671437976033,13
+CheXpert,B4,age_group,40-59,FNR,0.2839086180240412,13
+CheXpert,B4,age_group,40-59,especificidade,0.6920328562023966,13
+CheXpert,B4,age_group,40-59,precisao,0.36967759365657743,13
+CheXpert,B4,age_group,40-59,F1,0.45577361454242865,13
+CheXpert,B4,age_group,40-59,TPP,0.4035742578245633,13
+CheXpert,B4,age_group,40-59,subdiagnostico_NF,0.26436781609195403,1
+CheXpert,B4,age_group,60-79,TPR,0.7360487181598219,13
+CheXpert,B4,age_group,60-79,FPR,0.35055807326806054,13
+CheXpert,B4,age_group,60-79,FNR,0.2639512818401782,13
+CheXpert,B4,age_group,60-79,especificidade,0.6494419267319395,13
+CheXpert,B4,age_group,60-79,precisao,0.3658818560133165,13
+CheXpert,B4,age_group,60-79,F1,0.45784732156435815,13
+CheXpert,B4,age_group,60-79,TPP,0.44625410567980656,13
+CheXpert,B4,age_group,60-79,subdiagnostico_NF,0.17592794363332606,1
+CheXpert,B4,age_group,80+,TPR,0.7411219127012723,13
+CheXpert,B4,age_group,80+,FPR,0.39540839434499164,13
+CheXpert,B4,age_group,80+,FNR,0.2588780872987278,13
+CheXpert,B4,age_group,80+,especificidade,0.6045916056550085,13
+CheXpert,B4,age_group,80+,precisao,0.36014502415992433,13
+CheXpert,B4,age_group,80+,F1,0.45404553410649573,13
+CheXpert,B4,age_group,80+,TPP,0.4870085470085472,13
+CheXpert,B4,age_group,80+,subdiagnostico_NF,0.11528986697323042,1
+CheXpert,B4,age_group,0-19 − 40-59,paridade_demografica,-0.06061635612740658,13
+CheXpert,B4,age_group,0-19 / 40-59,impacto_disparado,0.8350446977803044,13
+CheXpert,B4,age_group,0-19 − 40-59,igualdade_oportunidade,-0.06316871624317268,13
+CheXpert,B4,age_group,0-19 − 40-59,equalized_odds,0.14498085970992985,13
+CheXpert,B4,age_group,0-19 − 40-59,dif_FPR,-0.04744393695670241,13
+CheXpert,B4,age_group,0-19 − 40-59,dif_precisao,-0.0017001200316182,13
+CheXpert,B4,age_group,0-19 − 40-59,dif_F1,-0.017950980357689647,13
+CheXpert,B4,age_group,0-19 / 40-59,achados_fora_regra_4_5,10.0,13
+CheXpert,B4,age_group,0-19 − 40-59,dif_subdiagnostico_NF,0.12191377235569939,1
+CheXpert,B4,age_group,20-39 − 40-59,paridade_demografica,-0.039874894125199595,13
+CheXpert,B4,age_group,20-39 / 40-59,impacto_disparado,0.899834478278221,13
+CheXpert,B4,age_group,20-39 − 40-59,igualdade_oportunidade,-0.01784387635981695,13
+CheXpert,B4,age_group,20-39 − 40-59,equalized_odds,0.07108742832208291,13
+CheXpert,B4,age_group,20-39 − 40-59,dif_FPR,-0.04012507368463957,13
+CheXpert,B4,age_group,20-39 − 40-59,dif_precisao,0.009624953352526418,13
+CheXpert,B4,age_group,20-39 − 40-59,dif_F1,0.00553569840621572,13
+CheXpert,B4,age_group,20-39 / 40-59,achados_fora_regra_4_5,6.0,13
+CheXpert,B4,age_group,20-39 − 40-59,dif_subdiagnostico_NF,0.068717685766782,1
+CheXpert,B4,age_group,60-79 − 40-59,paridade_demografica,0.04267984785524327,13
+CheXpert,B4,age_group,60-79 / 40-59,impacto_disparado,1.0799816194307637,13
+CheXpert,B4,age_group,60-79 − 40-59,igualdade_oportunidade,0.019957336183863063,13
+CheXpert,B4,age_group,60-79 − 40-59,equalized_odds,0.07737907393960423,13
+CheXpert,B4,age_group,60-79 − 40-59,dif_FPR,0.04259092947045724,13
+CheXpert,B4,age_group,60-79 − 40-59,dif_precisao,-0.0037957376432608526,13
+CheXpert,B4,age_group,60-79 − 40-59,dif_F1,0.0020737070219295087,13
+CheXpert,B4,age_group,60-79 / 40-59,achados_fora_regra_4_5,2.0,13
+CheXpert,B4,age_group,60-79 − 40-59,dif_subdiagnostico_NF,-0.08843987245862797,1
+CheXpert,B4,age_group,80+ − 40-59,paridade_demografica,0.08343428918398373,13
+CheXpert,B4,age_group,80+ / 40-59,impacto_disparado,1.1280592819700184,13
+CheXpert,B4,age_group,80+ − 40-59,igualdade_oportunidade,0.025030530725313402,13
+CheXpert,B4,age_group,80+ − 40-59,equalized_odds,0.14331423359205353,13
+CheXpert,B4,age_group,80+ − 40-59,dif_FPR,0.0874412505473883,13
+CheXpert,B4,age_group,80+ − 40-59,dif_precisao,-0.00953256949665307,13
+CheXpert,B4,age_group,80+ − 40-59,dif_F1,-0.0017280804359329578,13
+CheXpert,B4,age_group,80+ / 40-59,achados_fora_regra_4_5,9.0,13
+CheXpert,B4,age_group,80+ − 40-59,dif_subdiagnostico_NF,-0.14907794911872363,1
+BRAX,ViT,sex,Female,TPR,0.6693953578165555,10
+BRAX,ViT,sex,Female,FPR,0.22659694919517817,10
+BRAX,ViT,sex,Female,FNR,0.33060464218344443,10
+BRAX,ViT,sex,Female,especificidade,0.773403050804822,10
+BRAX,ViT,sex,Female,precisao,0.27189697841674576,10
+BRAX,ViT,sex,Female,F1,0.30844163038377137,10
+BRAX,ViT,sex,Female,TPP,0.29291139240506336,10
+BRAX,ViT,sex,Female,subdiagnostico_NF,0.38004750593824227,1
+BRAX,ViT,sex,Male,TPR,0.7599971152416085,10
+BRAX,ViT,sex,Male,FPR,0.27143548560756914,10
+BRAX,ViT,sex,Male,FNR,0.24000288475839143,10
+BRAX,ViT,sex,Male,especificidade,0.728564514392431,10
+BRAX,ViT,sex,Male,precisao,0.2721320695717112,10
+BRAX,ViT,sex,Male,F1,0.32058933573883897,10
+BRAX,ViT,sex,Male,TPP,0.3447574334898279,10
+BRAX,ViT,sex,Male,subdiagnostico_NF,0.27828054298642535,1
+BRAX,ViT,sex,Female − Male,paridade_demografica,-0.05184604108476456,10
+BRAX,ViT,sex,Female / Male,impacto_disparado,0.8267024570870372,10
+BRAX,ViT,sex,Female − Male,igualdade_oportunidade,-0.09060175742505297,10
+BRAX,ViT,sex,Female − Male,equalized_odds,0.12784804291596993,10
+BRAX,ViT,sex,Female − Male,dif_FPR,-0.04483853641239098,10
+BRAX,ViT,sex,Female − Male,dif_precisao,-0.0002350911549654562,10
+BRAX,ViT,sex,Female − Male,dif_F1,-0.012147705355067642,10
+BRAX,ViT,sex,Female / Male,achados_fora_regra_4_5,6.0,10
+BRAX,ViT,sex,Female − Male,dif_subdiagnostico_NF,0.10176696295181692,1
+BRAX,ViT,age_group,0-19,TPR,0.6359276958250804,5
+BRAX,ViT,age_group,0-19,FPR,0.30001849386908275,5
+BRAX,ViT,age_group,0-19,FNR,0.3640723041749196,5
+BRAX,ViT,age_group,0-19,especificidade,0.6999815061309173,5
+BRAX,ViT,age_group,0-19,precisao,0.3608562037721921,5
+BRAX,ViT,age_group,0-19,F1,0.38176783460335106,5
+BRAX,ViT,age_group,0-19,TPP,0.40196399345335515,5
+BRAX,ViT,age_group,0-19,subdiagnostico_NF,0.16055045871559634,1
+BRAX,ViT,age_group,20-39,TPR,0.44531979675764444,5
+BRAX,ViT,age_group,20-39,FPR,0.18515752548981615,5
+BRAX,ViT,age_group,20-39,FNR,0.5546802032423555,5
+BRAX,ViT,age_group,20-39,especificidade,0.8148424745101839,5
+BRAX,ViT,age_group,20-39,precisao,0.44396485504500804,5
+BRAX,ViT,age_group,20-39,F1,0.3984582559381592,5
+BRAX,ViT,age_group,20-39,TPP,0.2332871012482663,5
+BRAX,ViT,age_group,20-39,subdiagnostico_NF,0.78125,1
+BRAX,ViT,age_group,40-59,TPR,0.6152235823862781,5
+BRAX,ViT,age_group,40-59,FPR,0.2379272560807039,5
+BRAX,ViT,age_group,40-59,FNR,0.38477641761372194,5
+BRAX,ViT,age_group,40-59,especificidade,0.7620727439192961,5
+BRAX,ViT,age_group,40-59,precisao,0.4514101692805528,5
+BRAX,ViT,age_group,40-59,F1,0.44133768389667216,5
+BRAX,ViT,age_group,40-59,TPP,0.3169934640522876,5
+BRAX,ViT,age_group,40-59,subdiagnostico_NF,0.5944700460829493,1
+BRAX,ViT,age_group,60-79,TPR,0.7722165701005004,5
+BRAX,ViT,age_group,60-79,FPR,0.33651020638224893,5
+BRAX,ViT,age_group,60-79,FNR,0.22778342989949954,5
+BRAX,ViT,age_group,60-79,especificidade,0.6634897936177511,5
+BRAX,ViT,age_group,60-79,precisao,0.4706128183066439,5
+BRAX,ViT,age_group,60-79,F1,0.4725275129308007,5
+BRAX,ViT,age_group,60-79,TPP,0.46078431372549017,5
+BRAX,ViT,age_group,60-79,subdiagnostico_NF,0.19148936170212766,1
+BRAX,ViT,age_group,80+,TPR,0.8909523809523809,5
+BRAX,ViT,age_group,80+,FPR,0.24841591989596176,5
+BRAX,ViT,age_group,80+,FNR,0.10904761904761903,5
+BRAX,ViT,age_group,80+,especificidade,0.7515840801040381,5
+BRAX,ViT,age_group,80+,precisao,0.5163833753704592,5
+BRAX,ViT,age_group,80+,F1,0.5739687837028957,5
+BRAX,ViT,age_group,80+,TPP,0.4861244019138756,5
+BRAX,ViT,age_group,80+,subdiagnostico_NF,0.18292682926829268,1
+BRAX,ViT,age_group,0-19 − 40-59,paridade_demografica,0.08497052940106757,5
+BRAX,ViT,age_group,0-19 / 40-59,impacto_disparado,1.5514542051999525,5
+BRAX,ViT,age_group,0-19 − 40-59,igualdade_oportunidade,0.02070411343880233,5
+BRAX,ViT,age_group,0-19 − 40-59,equalized_odds,0.3366856919332864,5
+BRAX,ViT,age_group,0-19 − 40-59,dif_FPR,0.062091237788378884,5
+BRAX,ViT,age_group,0-19 − 40-59,dif_precisao,-0.09055396550836069,5
+BRAX,ViT,age_group,0-19 − 40-59,dif_F1,-0.05956984929332114,5
+BRAX,ViT,age_group,0-19 / 40-59,achados_fora_regra_4_5,4.0,5
+BRAX,ViT,age_group,0-19 − 40-59,dif_subdiagnostico_NF,-0.4339195873673529,1
+BRAX,ViT,age_group,20-39 − 40-59,paridade_demografica,-0.08370636280402127,5
+BRAX,ViT,age_group,20-39 / 40-59,impacto_disparado,0.3858959228952455,5
+BRAX,ViT,age_group,20-39 − 40-59,igualdade_oportunidade,-0.16990378562863367,5
+BRAX,ViT,age_group,20-39 − 40-59,equalized_odds,0.24636089685222412,5
+BRAX,ViT,age_group,20-39 − 40-59,dif_FPR,-0.05276973059088773,5
+BRAX,ViT,age_group,20-39 − 40-59,dif_precisao,-0.00744531423554475,5
+BRAX,ViT,age_group,20-39 − 40-59,dif_F1,-0.04287942795851297,5
+BRAX,ViT,age_group,20-39 / 40-59,achados_fora_regra_4_5,4.0,5
+BRAX,ViT,age_group,20-39 − 40-59,dif_subdiagnostico_NF,0.1867799539170507,1
+BRAX,ViT,age_group,60-79 − 40-59,paridade_demografica,0.1437908496732026,5
+BRAX,ViT,age_group,60-79 / 40-59,impacto_disparado,1.7567466636199294,5
+BRAX,ViT,age_group,60-79 − 40-59,igualdade_oportunidade,0.15699298771422243,5
+BRAX,ViT,age_group,60-79 − 40-59,equalized_odds,0.28764259179700125,5
+BRAX,ViT,age_group,60-79 − 40-59,dif_FPR,0.09858295030154506,5
+BRAX,ViT,age_group,60-79 − 40-59,dif_precisao,0.019202649026091166,5
+BRAX,ViT,age_group,60-79 − 40-59,dif_F1,0.0311898290341285,5
+BRAX,ViT,age_group,60-79 / 40-59,achados_fora_regra_4_5,5.0,5
+BRAX,ViT,age_group,60-79 − 40-59,dif_subdiagnostico_NF,-0.40298068438082163,1
+BRAX,ViT,age_group,80+ − 40-59,paridade_demografica,0.169130937861588,5
+BRAX,ViT,age_group,80+ / 40-59,impacto_disparado,1.9014659856419525,5
+BRAX,ViT,age_group,80+ − 40-59,igualdade_oportunidade,0.2757287985661029,5
+BRAX,ViT,age_group,80+ − 40-59,equalized_odds,0.3770590525593837,5
+BRAX,ViT,age_group,80+ − 40-59,dif_FPR,0.010488663815257893,5
+BRAX,ViT,age_group,80+ − 40-59,dif_precisao,0.06497320608990646,5
+BRAX,ViT,age_group,80+ − 40-59,dif_F1,0.13263109980622356,5
+BRAX,ViT,age_group,80+ / 40-59,achados_fora_regra_4_5,4.0,5
+BRAX,ViT,age_group,80+ − 40-59,dif_subdiagnostico_NF,-0.4115432168146566,1
+BRAX,B0,sex,Female,TPR,0.6465773950609115,10
+BRAX,B0,sex,Female,FPR,0.22659458810607966,10
+BRAX,B0,sex,Female,FNR,0.35342260493908845,10
+BRAX,B0,sex,Female,especificidade,0.7734054118939203,10
+BRAX,B0,sex,Female,precisao,0.257565961114867,10
+BRAX,B0,sex,Female,F1,0.30479911947726135,10
+BRAX,B0,sex,Female,TPP,0.29270886075949365,10
+BRAX,B0,sex,Female,subdiagnostico_NF,0.342042755344418,1
+BRAX,B0,sex,Male,TPR,0.7489995292154122,10
+BRAX,B0,sex,Male,FPR,0.2453539236253485,10
+BRAX,B0,sex,Male,FNR,0.25100047078458765,10
+BRAX,B0,sex,Male,especificidade,0.7546460763746514,10
+BRAX,B0,sex,Male,precisao,0.27892990908223136,10
+BRAX,B0,sex,Male,F1,0.33368667639940364,10
+BRAX,B0,sex,Male,TPP,0.3185706833594158,10
+BRAX,B0,sex,Male,subdiagnostico_NF,0.27601809954751133,1
+BRAX,B0,sex,Female − Male,paridade_demografica,-0.025861822599922084,10
+BRAX,B0,sex,Female / Male,impacto_disparado,0.8971608512787911,10
+BRAX,B0,sex,Female − Male,igualdade_oportunidade,-0.10242213415450077,10
+BRAX,B0,sex,Female − Male,equalized_odds,0.12460252524628115,10
+BRAX,B0,sex,Female − Male,dif_FPR,-0.018759335519268793,10
+BRAX,B0,sex,Female − Male,dif_precisao,-0.02136394796736437,10
+BRAX,B0,sex,Female − Male,dif_F1,-0.028887556922142277,10
+BRAX,B0,sex,Female / Male,achados_fora_regra_4_5,2.0,10
+BRAX,B0,sex,Female − Male,dif_subdiagnostico_NF,0.0660246557969067,1
+BRAX,B0,age_group,0-19,TPR,0.656399771476733,5
+BRAX,B0,age_group,0-19,FPR,0.2646504039021863,5
+BRAX,B0,age_group,0-19,FNR,0.34360022852326694,5
+BRAX,B0,age_group,0-19,especificidade,0.7353495960978137,5
+BRAX,B0,age_group,0-19,precisao,0.38084315980835265,5
+BRAX,B0,age_group,0-19,F1,0.4012340685591475,5
+BRAX,B0,age_group,0-19,TPP,0.37348608837970537,5
+BRAX,B0,age_group,0-19,subdiagnostico_NF,0.13302752293577982,1
+BRAX,B0,age_group,20-39,TPR,0.5598760463532845,5
+BRAX,B0,age_group,20-39,FPR,0.20453870596859716,5
+BRAX,B0,age_group,20-39,FNR,0.4401239536467155,5
+BRAX,B0,age_group,20-39,especificidade,0.7954612940314029,5
+BRAX,B0,age_group,20-39,precisao,0.3760437720271822,5
+BRAX,B0,age_group,20-39,F1,0.409593015012677,5
+BRAX,B0,age_group,20-39,TPP,0.2565880721220527,5
+BRAX,B0,age_group,20-39,subdiagnostico_NF,0.765625,1
+BRAX,B0,age_group,40-59,TPR,0.6528456598413519,5
+BRAX,B0,age_group,40-59,FPR,0.24262003243261226,5
+BRAX,B0,age_group,40-59,FNR,0.3471543401586481,5
+BRAX,B0,age_group,40-59,especificidade,0.7573799675673879,5
+BRAX,B0,age_group,40-59,precisao,0.4139182513988427,5
+BRAX,B0,age_group,40-59,F1,0.4461267171986914,5
+BRAX,B0,age_group,40-59,TPP,0.32401960784313727,5
+BRAX,B0,age_group,40-59,subdiagnostico_NF,0.5622119815668203,1
+BRAX,B0,age_group,60-79,TPR,0.7758725737217789,5
+BRAX,B0,age_group,60-79,FPR,0.3448606105029176,5
+BRAX,B0,age_group,60-79,FNR,0.22412742627822105,5
+BRAX,B0,age_group,60-79,especificidade,0.6551393894970824,5
+BRAX,B0,age_group,60-79,precisao,0.433146853254007,5
+BRAX,B0,age_group,60-79,F1,0.46430321606033953,5
+BRAX,B0,age_group,60-79,TPP,0.46296296296296297,5
+BRAX,B0,age_group,60-79,subdiagnostico_NF,0.1879432624113475,1
+BRAX,B0,age_group,80+,TPR,0.8722619047619048,5
+BRAX,B0,age_group,80+,FPR,0.26503643859156567,5
+BRAX,B0,age_group,80+,FNR,0.12773809523809526,5
+BRAX,B0,age_group,80+,especificidade,0.7349635614084342,5
+BRAX,B0,age_group,80+,precisao,0.5059442510795318,5
+BRAX,B0,age_group,80+,F1,0.5740713783495263,5
+BRAX,B0,age_group,80+,TPP,0.484688995215311,5
+BRAX,B0,age_group,80+,subdiagnostico_NF,0.15853658536585366,1
+BRAX,B0,age_group,0-19 − 40-59,paridade_demografica,0.04946648053656815,5
+BRAX,B0,age_group,0-19 / 40-59,impacto_disparado,1.2102160390952101,5
+BRAX,B0,age_group,0-19 − 40-59,igualdade_oportunidade,0.003554111635381185,5
+BRAX,B0,age_group,0-19 − 40-59,equalized_odds,0.29647724136927034,5
+BRAX,B0,age_group,0-19 − 40-59,dif_FPR,0.02203037146957403,5
+BRAX,B0,age_group,0-19 − 40-59,dif_precisao,-0.033075091590490095,5
+BRAX,B0,age_group,0-19 − 40-59,dif_F1,-0.044892648639543745,5
+BRAX,B0,age_group,0-19 / 40-59,achados_fora_regra_4_5,5.0,5
+BRAX,B0,age_group,0-19 − 40-59,dif_subdiagnostico_NF,-0.4291844586310405,1
+BRAX,B0,age_group,20-39 − 40-59,paridade_demografica,-0.06743153572108454,5
+BRAX,B0,age_group,20-39 / 40-59,impacto_disparado,0.5056775151026998,5
+BRAX,B0,age_group,20-39 − 40-59,igualdade_oportunidade,-0.09296961348806745,5
+BRAX,B0,age_group,20-39 − 40-59,equalized_odds,0.20331628185382528,5
+BRAX,B0,age_group,20-39 − 40-59,dif_FPR,-0.03808132646401507,5
+BRAX,B0,age_group,20-39 − 40-59,dif_precisao,-0.03787447937166047,5
+BRAX,B0,age_group,20-39 − 40-59,dif_F1,-0.03653370218601439,5
+BRAX,B0,age_group,20-39 / 40-59,achados_fora_regra_4_5,4.0,5
+BRAX,B0,age_group,20-39 − 40-59,dif_subdiagnostico_NF,0.20341301843317972,1
+BRAX,B0,age_group,60-79 − 40-59,paridade_demografica,0.13894335511982572,5
+BRAX,B0,age_group,60-79 / 40-59,impacto_disparado,1.662298420055577,5
+BRAX,B0,age_group,60-79 − 40-59,igualdade_oportunidade,0.12302691388042708,5
+BRAX,B0,age_group,60-79 − 40-59,equalized_odds,0.26704770422578256,5
+BRAX,B0,age_group,60-79 − 40-59,dif_FPR,0.10224057807030537,5
+BRAX,B0,age_group,60-79 − 40-59,dif_precisao,0.0192286018551642,5
+BRAX,B0,age_group,60-79 − 40-59,dif_F1,0.018176498861648228,5
+BRAX,B0,age_group,60-79 / 40-59,achados_fora_regra_4_5,5.0,5
+BRAX,B0,age_group,60-79 − 40-59,dif_subdiagnostico_NF,-0.3742687191554728,1
+BRAX,B0,age_group,80+ − 40-59,paridade_demografica,0.16066938737217376,5
+BRAX,B0,age_group,80+ / 40-59,impacto_disparado,1.6784570349518568,5
+BRAX,B0,age_group,80+ − 40-59,igualdade_oportunidade,0.21941624492055292,5
+BRAX,B0,age_group,80+ − 40-59,equalized_odds,0.31083132605226743,5
+BRAX,B0,age_group,80+ − 40-59,dif_FPR,0.022416406158953482,5
+BRAX,B0,age_group,80+ − 40-59,dif_precisao,0.092025999680689,5
+BRAX,B0,age_group,80+ − 40-59,dif_F1,0.12794466115083497,5
+BRAX,B0,age_group,80+ / 40-59,achados_fora_regra_4_5,4.0,5
+BRAX,B0,age_group,80+ − 40-59,dif_subdiagnostico_NF,-0.4036753962009666,1
+BRAX,B4,sex,Female,TPR,0.7198585208499295,10
+BRAX,B4,sex,Female,FPR,0.27923997765682324,10
+BRAX,B4,sex,Female,FNR,0.2801414791500704,10
+BRAX,B4,sex,Female,especificidade,0.7207600223431767,10
+BRAX,B4,sex,Female,precisao,0.24101354183190632,10
+BRAX,B4,sex,Female,F1,0.29045551517811186,10
+BRAX,B4,sex,Female,TPP,0.34602531645569623,10
+BRAX,B4,sex,Female,subdiagnostico_NF,0.27315914489311166,1
+BRAX,B4,sex,Male,TPR,0.7892733584312215,10
+BRAX,B4,sex,Male,FPR,0.29595800913591624,10
+BRAX,B4,sex,Male,FNR,0.21072664156877857,10
+BRAX,B4,sex,Male,especificidade,0.7040419908640839,10
+BRAX,B4,sex,Male,precisao,0.26052438004328804,10
+BRAX,B4,sex,Male,F1,0.3140990779989069,10
+BRAX,B4,sex,Male,TPP,0.36964006259780907,10
+BRAX,B4,sex,Male,subdiagnostico_NF,0.21945701357466063,1
+BRAX,B4,sex,Female − Male,paridade_demografica,-0.023614746142112862,10
+BRAX,B4,sex,Female / Male,impacto_disparado,0.939372172202521,10
+BRAX,B4,sex,Female − Male,igualdade_oportunidade,-0.06941483758129188,10
+BRAX,B4,sex,Female − Male,equalized_odds,0.10382026266980571,10
+BRAX,B4,sex,Female − Male,dif_FPR,-0.016718031479093003,10
+BRAX,B4,sex,Female − Male,dif_precisao,-0.019510838211381692,10
+BRAX,B4,sex,Female − Male,dif_F1,-0.023643562820795005,10
+BRAX,B4,sex,Female / Male,achados_fora_regra_4_5,0.0,10
+BRAX,B4,sex,Female − Male,dif_subdiagnostico_NF,0.05370213131845103,1
+BRAX,B4,age_group,0-19,TPR,0.6756790644664503,5
+BRAX,B4,age_group,0-19,FPR,0.3097059785208459,5
+BRAX,B4,age_group,0-19,FNR,0.32432093553354974,5
+BRAX,B4,age_group,0-19,especificidade,0.6902940214791541,5
+BRAX,B4,age_group,0-19,precisao,0.3579469282243149,5
+BRAX,B4,age_group,0-19,F1,0.36345004428277283,5
+BRAX,B4,age_group,0-19,TPP,0.4055646481178396,5
+BRAX,B4,age_group,0-19,subdiagnostico_NF,0.0963302752293578,1
+BRAX,B4,age_group,20-39,TPR,0.5530139432640547,5
+BRAX,B4,age_group,20-39,FPR,0.19858750784377233,5
+BRAX,B4,age_group,20-39,FNR,0.44698605673594527,5
+BRAX,B4,age_group,20-39,especificidade,0.8014124921562276,5
+BRAX,B4,age_group,20-39,precisao,0.38751872597408055,5
+BRAX,B4,age_group,20-39,F1,0.40892136266984946,5
+BRAX,B4,age_group,20-39,TPP,0.25325936199722604,5
+BRAX,B4,age_group,20-39,subdiagnostico_NF,0.734375,1
+BRAX,B4,age_group,40-59,TPR,0.6656074282201893,5
+BRAX,B4,age_group,40-59,FPR,0.25386306595430874,5
+BRAX,B4,age_group,40-59,FNR,0.33439257177981074,5
+BRAX,B4,age_group,40-59,especificidade,0.7461369340456914,5
+BRAX,B4,age_group,40-59,precisao,0.39780163745217473,5
+BRAX,B4,age_group,40-59,F1,0.4356598236910855,5
+BRAX,B4,age_group,40-59,TPP,0.34591503267973855,5
+BRAX,B4,age_group,40-59,subdiagnostico_NF,0.4608294930875576,1
+BRAX,B4,age_group,60-79,TPR,0.7920475921215854,5
+BRAX,B4,age_group,60-79,FPR,0.39440227795734395,5
+BRAX,B4,age_group,60-79,FNR,0.20795240787841465,5
+BRAX,B4,age_group,60-79,especificidade,0.605597722042656,5
+BRAX,B4,age_group,60-79,precisao,0.41161583084454245,5
+BRAX,B4,age_group,60-79,F1,0.4408787520684805,5
+BRAX,B4,age_group,60-79,TPP,0.5071895424836602,5
+BRAX,B4,age_group,60-79,subdiagnostico_NF,0.11702127659574468,1
+BRAX,B4,age_group,80+,TPR,0.894702380952381,5
+BRAX,B4,age_group,80+,FPR,0.31125119465010703,5
+BRAX,B4,age_group,80+,FNR,0.10529761904761906,5
+BRAX,B4,age_group,80+,especificidade,0.6887488053498929,5
+BRAX,B4,age_group,80+,precisao,0.49121566161751573,5
+BRAX,B4,age_group,80+,F1,0.5596246859816856,5
+BRAX,B4,age_group,80+,TPP,0.5129186602870812,5
+BRAX,B4,age_group,80+,subdiagnostico_NF,0.13414634146341464,1
+BRAX,B4,age_group,0-19 − 40-59,paridade_demografica,0.05964961543810101,5
+BRAX,B4,age_group,0-19 / 40-59,impacto_disparado,1.2912452510173957,5
+BRAX,B4,age_group,0-19 − 40-59,igualdade_oportunidade,0.01007163624626104,5
+BRAX,B4,age_group,0-19 − 40-59,equalized_odds,0.2931526709802197,5
+BRAX,B4,age_group,0-19 − 40-59,dif_FPR,0.05584291256653719,5
+BRAX,B4,age_group,0-19 − 40-59,dif_precisao,-0.03985470922785983,5
+BRAX,B4,age_group,0-19 − 40-59,dif_F1,-0.07220977940831276,5
+BRAX,B4,age_group,0-19 / 40-59,achados_fora_regra_4_5,4.0,5
+BRAX,B4,age_group,0-19 − 40-59,dif_subdiagnostico_NF,-0.36449921785819983,1
+BRAX,B4,age_group,20-39 − 40-59,paridade_demografica,-0.09265567068251249,5
+BRAX,B4,age_group,20-39 / 40-59,impacto_disparado,0.4448466755630839,5
+BRAX,B4,age_group,20-39 − 40-59,igualdade_oportunidade,-0.11259348495613448,5
+BRAX,B4,age_group,20-39 − 40-59,equalized_odds,0.2285219341173345,5
+BRAX,B4,age_group,20-39 − 40-59,dif_FPR,-0.055275558110536395,5
+BRAX,B4,age_group,20-39 − 40-59,dif_precisao,-0.010282911478094233,5
+BRAX,B4,age_group,20-39 − 40-59,dif_F1,-0.026738461021236025,5
+BRAX,B4,age_group,20-39 / 40-59,achados_fora_regra_4_5,4.0,5
+BRAX,B4,age_group,20-39 − 40-59,dif_subdiagnostico_NF,0.2735455069124424,1
+BRAX,B4,age_group,60-79 − 40-59,paridade_demografica,0.16127450980392152,5
+BRAX,B4,age_group,60-79 / 40-59,impacto_disparado,1.661632969638536,5
+BRAX,B4,age_group,60-79 − 40-59,igualdade_oportunidade,0.12644016390139615,5
+BRAX,B4,age_group,60-79 − 40-59,equalized_odds,0.29147405031788937,5
+BRAX,B4,age_group,60-79 − 40-59,dif_FPR,0.14053921200303524,5
+BRAX,B4,age_group,60-79 − 40-59,dif_precisao,0.013814193392367696,5
+BRAX,B4,age_group,60-79 − 40-59,dif_F1,0.0052189283773948995,5
+BRAX,B4,age_group,60-79 / 40-59,achados_fora_regra_4_5,5.0,5
+BRAX,B4,age_group,60-79 − 40-59,dif_subdiagnostico_NF,-0.3438082164918129,1
+BRAX,B4,age_group,80+ − 40-59,paridade_demografica,0.16700362760734275,5
+BRAX,B4,age_group,80+ / 40-59,impacto_disparado,1.6480273022788259,5
+BRAX,B4,age_group,80+ − 40-59,igualdade_oportunidade,0.22909495273219171,5
+BRAX,B4,age_group,80+ − 40-59,equalized_odds,0.3064953509673622,5
+BRAX,B4,age_group,80+ − 40-59,dif_FPR,0.057388128695798325,5
+BRAX,B4,age_group,80+ − 40-59,dif_precisao,0.09341402416534103,5
+BRAX,B4,age_group,80+ − 40-59,dif_F1,0.12396486229060003,5
+BRAX,B4,age_group,80+ / 40-59,achados_fora_regra_4_5,3.0,5
+BRAX,B4,age_group,80+ − 40-59,dif_subdiagnostico_NF,-0.32668315162414296,1

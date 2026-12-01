@@ -1,0 +1,15 @@
+# Dados por imagem, predições e pesos não são versionados (BRAX: o acordo de uso do PhysioNet proíbe redistribuir)
+*_predictions*.csv
+predicoes/
+por_imagem/
+val_meta.csv
+test_meta.csv
+split_pacientes*.csv
+dados*/
+*.pt
+# Saídas locais
+trabalho/
+figuras/
+__pycache__/
+.ipynb_checkpoints/
+desktop.ini

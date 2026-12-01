@@ -1,0 +1,9 @@
+base,modelo,sexo,medida,valor,ic_inf,ic_sup,n
+chexpert,effb0,Female,spearman_escore_sexo_vs_NF_com_achado,0.0580958192474438,0.03518561643159067,0.08098252448360217,14221
+chexpert,effb0,Male,spearman_escore_sexo_vs_NF_com_achado,-0.09252742628257328,-0.1136217278040911,-0.07146514706260458,20126
+chexpert,dinov3_vitb16,Female,spearman_escore_sexo_vs_NF_com_achado,0.0678568123553014,0.04361525129217499,0.09353728435516902,14221
+chexpert,dinov3_vitb16,Male,spearman_escore_sexo_vs_NF_com_achado,-0.12306968230125329,-0.144524747083023,-0.10117666023506497,20126
+brax,effb0,Female,spearman_escore_sexo_vs_NF_com_achado,0.3709379041462068,0.27092282593277345,0.4542951897198152,421
+brax,effb0,Male,spearman_escore_sexo_vs_NF_com_achado,-0.40169074872552735,-0.48125699478519857,-0.30688253040062397,442
+brax,dinov3_vitb16,Female,spearman_escore_sexo_vs_NF_com_achado,0.3193116748572507,0.22155381570648694,0.41696522586293694,421
+brax,dinov3_vitb16,Male,spearman_escore_sexo_vs_NF_com_achado,-0.31921951009370647,-0.4019956906999171,-0.2312375451332199,442

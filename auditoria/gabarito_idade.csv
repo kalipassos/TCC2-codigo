@@ -1,0 +1,49 @@
+grupo,estatistica,valor,notebook,situacao,como_conferir
+AUC macro no teste por faixa (média de 5 repetições),0% 80+ no treino → teste 0-19,"0,7434",0.7434,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 0-19, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),0% 80+ no treino → teste 20-39,"0,7469",0.7469,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 20-39, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),0% 80+ no treino → teste 40-59,"0,7340",0.7340,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 40-59, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),0% 80+ no treino → teste 60-79,"0,7120",0.7120,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 60-79, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),0% 80+ no treino → teste 80+,"0,6837",0.6837,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 80+, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),50% 80+ no treino → teste 0-19,"0,7313",0.7313,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 0-19, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),50% 80+ no treino → teste 20-39,"0,7386",0.7386,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 20-39, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),50% 80+ no treino → teste 40-59,"0,7285",0.7285,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 40-59, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),50% 80+ no treino → teste 60-79,"0,7113",0.7113,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 60-79, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),50% 80+ no treino → teste 80+,"0,6958",0.6958,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 80+, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),100% 80+ no treino → teste 0-19,"0,7027",0.7027,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 0-19, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),100% 80+ no treino → teste 20-39,"0,7181",0.7181,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 20-39, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),100% 80+ no treino → teste 40-59,"0,7153",0.7153,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 40-59, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),100% 80+ no treino → teste 60-79,"0,7041",0.7041,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 60-79, depois média das 5 reps"
+AUC macro no teste por faixa (média de 5 repetições),100% 80+ no treino → teste 80+,"0,6983",0.6983,confere com o notebook,"auc_por_faixa_achado.csv: média de auc por (prop, rep) na faixa 80+, depois média das 5 reps"
+Diferença 80+ − 40–59 (AUC macro),0% 80+ no treino,"−0,0503",-0.0503,confere com o notebook,média das 5 reps de (macro 80+ − macro 40–59)
+Diferença 80+ − 40–59 (AUC macro),50% 80+ no treino,"−0,0327",-0.0327,confere com o notebook,média das 5 reps de (macro 80+ − macro 40–59)
+Diferença 80+ − 40–59 (AUC macro),100% 80+ no treino,"−0,0170",-0.0170,confere com o notebook,média das 5 reps de (macro 80+ − macro 40–59)
+"Contraste contra o braço de 50% (Mann–Whitney, 5 vs 5)","0% − 50%, teste 0-19","+0,0121",0.0121,confere com o notebook,"p bicaudal = 0.0079 (o menor possível com 5 vs 5 é 0,0079)"
+"Contraste contra o braço de 50% (Mann–Whitney, 5 vs 5)","100% − 50%, teste 0-19","−0,0286",-0.0286,confere com o notebook,"p bicaudal = 0.0079 (o menor possível com 5 vs 5 é 0,0079)"
+"Contraste contra o braço de 50% (Mann–Whitney, 5 vs 5)","0% − 50%, teste 20-39","+0,0083",0.0083,confere com o notebook,"p bicaudal = 0.0079 (o menor possível com 5 vs 5 é 0,0079)"
+"Contraste contra o braço de 50% (Mann–Whitney, 5 vs 5)","100% − 50%, teste 20-39","−0,0205",-0.0205,confere com o notebook,"p bicaudal = 0.0079 (o menor possível com 5 vs 5 é 0,0079)"
+"Contraste contra o braço de 50% (Mann–Whitney, 5 vs 5)","0% − 50%, teste 40-59","+0,0055",0.0055,confere com o notebook,"p bicaudal = 0.0079 (o menor possível com 5 vs 5 é 0,0079)"
+"Contraste contra o braço de 50% (Mann–Whitney, 5 vs 5)","100% − 50%, teste 40-59","−0,0132",-0.0132,confere com o notebook,"p bicaudal = 0.0079 (o menor possível com 5 vs 5 é 0,0079)"
+"Contraste contra o braço de 50% (Mann–Whitney, 5 vs 5)","0% − 50%, teste 60-79","+0,0007",0.0007,confere com o notebook,"p bicaudal = 0.3095 (o menor possível com 5 vs 5 é 0,0079)"
+"Contraste contra o braço de 50% (Mann–Whitney, 5 vs 5)","100% − 50%, teste 60-79","−0,0072",-0.0072,confere com o notebook,"p bicaudal = 0.0079 (o menor possível com 5 vs 5 é 0,0079)"
+"Contraste contra o braço de 50% (Mann–Whitney, 5 vs 5)","0% − 50%, teste 80+","−0,0121",-0.0121,confere com o notebook,"p bicaudal = 0.0079 (o menor possível com 5 vs 5 é 0,0079)"
+"Contraste contra o braço de 50% (Mann–Whitney, 5 vs 5)","100% − 50%, teste 80+","+0,0025",0.0025,confere com o notebook,"p bicaudal = 0.0317 (o menor possível com 5 vs 5 é 0,0079)"
+Tendência,Inclinação de (80+ − 40–59) por 100 p.p. de 80+ no treino,"+0,0333",0.0333,confere com o notebook,"regressão da diferença média sobre 0 / 0,5 / 1"
+Tendência,p exato da inclinação (6^5 = 7.776 permutações dentro de cada rep),"0,0003",,,"2 de 7.776 permutações tão extremas; o notebook mostrou 0,0005 por Monte Carlo (piso 1/20.001)"
+Tendência,Repetições em que a diferença diminui de 0% → 50% → 100%,5,,,5 de 5 = monotônico em todas
+"Ganho/perda do grupo (idosos, teste 80+)",50% − 0%,"+0,0121",,,
+"Ganho/perda do grupo (idosos, teste 80+)",100% − 50%,"+0,0025",,,
+"Ganho/perda do grupo (idosos, teste 80+)",100% − 0%,"+0,0146",,,
+"Ganho/perda do grupo (meia-idade, teste 40-59)",50% − 0%,"−0,0055",,,
+"Ganho/perda do grupo (meia-idade, teste 40-59)",100% − 50%,"−0,0132",,,
+"Ganho/perda do grupo (meia-idade, teste 40-59)",100% − 0%,"−0,0188",,,
+Por achado,Achados em que a diferença 80+ − 40–59 melhora com mais 80+ no treino,14,,,"idade_por_achado.csv, coluna inclinacao > 0 (de 14)"
+Por achado,Maior inclinação: Fracture,"+0,068",,,359 positivos 80+ no teste
+Por achado,Maior inclinação: Support Devices,"+0,055",,,3003 positivos 80+ no teste
+Por achado,Maior inclinação: Pneumothorax,"+0,055",,,385 positivos 80+ no teste
+Por achado,Menor inclinação: Lung Opacity,"+0,011",,,3766 positivos 80+ no teste
+Por achado,Menor inclinação: Atelectasis,"+0,010",,,2080 positivos 80+ no teste
+AUC macro no teste inteiro (log do treino),0% 80+ no treino,"0,7219",,,"média das 5 linhas ""AUC macro (14)"" do log"
+AUC macro no teste inteiro (log do treino),50% 80+ no treino,"0,7221",,,"média das 5 linhas ""AUC macro (14)"" do log"
+AUC macro no teste inteiro (log do treino),100% 80+ no treino,"0,7119",,,"média das 5 linhas ""AUC macro (14)"" do log"
+Dados do teste,Imagens de teste com idade 40–59,11458,,,
+Dados do teste,Imagens de teste com idade 80+,6300,,,
